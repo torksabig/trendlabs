@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05T01:51:47.698205+00:00",
+  "generated_at": "2026-12-05T10:48:34.942041+00:00",
   "timeframe": "1h",
   "data_source": "yfinance",
-  "last_collection": "2026-12-05T01:51:38.951911+00:00",
-  "last_simulation": "2026-12-05T01:51:44.168412+00:00",
+  "last_collection": "2026-12-05T10:48:27.000987+00:00",
+  "last_simulation": "2026-12-05T10:48:31.561801+00:00",
   "last_research": null,
-  "last_prediction": "2026-12-05T01:51:46.647419+00:00",
-  "next_prediction_at": "2026-12-05T02:15:00+00:00",
+  "last_prediction": "2026-12-05T10:48:33.935431+00:00",
+  "next_prediction_at": "2026-12-05T11:15:00+00:00",
   "updates": {
-    "snapshot": "2026-12-05T01:51:47.699076+00:00",
-    "collection": "2026-12-05T01:51:38.951911+00:00",
-    "simulation": "2026-12-05T01:51:44.168412+00:00",
+    "snapshot": "2026-12-05T10:48:34.942688+00:00",
+    "collection": "2026-12-05T10:48:27.000987+00:00",
+    "simulation": "2026-12-05T10:48:31.561801+00:00",
     "research": null,
-    "prediction": "2026-12-05T01:51:46.647419+00:00",
-    "next_prediction": "2026-12-05T02:15:00+00:00",
+    "prediction": "2026-12-05T10:48:33.935431+00:00",
+    "next_prediction": "2026-12-05T11:15:00+00:00",
     "schedule": "Hourly GitHub Actions at :15 UTC \u2014 collect \u2192 simulate \u2192 predict"
   },
   "predictions": {
@@ -29,8 +29,8 @@
         "summary": "AAPL 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.30%). Trend=trending_bearish, RSI=38.7, ADX=25.6, ATR\u22480.59%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.706039+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.024292+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 347.61559691500224,
@@ -55,8 +55,8 @@
         "summary": "AMD 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=45.1, ADX=23.5, ATR\u22482.24%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.967235+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.273166+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 459.64564750796006,
@@ -81,8 +81,8 @@
         "summary": "CVX 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=45.3, ADX=24.3, ATR\u22480.54%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.307169+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.605571+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 212.8751113279243,
@@ -107,8 +107,8 @@
         "summary": "GS 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.42%). Trend=trending_bearish, RSI=36.6, ADX=30.0, ATR\u22480.84%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.136592+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.437960+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 832.0527246862123,
@@ -133,8 +133,8 @@
         "summary": "JNJ 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.34%). Trend=sideways, RSI=51.6, ADX=20.9, ATR\u22480.68%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.391975+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.688133+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 267.40073597881104,
@@ -159,8 +159,8 @@
         "summary": "JPM 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.31%). Trend=trending_bearish, RSI=39.6, ADX=27.9, ATR\u22480.63%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.052428+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.355911+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 320.49875017627585,
@@ -185,8 +185,8 @@
         "summary": "MSFT 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.47%). Trend=risk_off, RSI=27.5, ADX=44.3, ATR\u22480.94%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.792196+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.109077+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "risk_off",
           "ema_20": 461.6306178282922,
@@ -211,8 +211,8 @@
         "summary": "NVDA 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -1.02%). Trend=risk_off, RSI=32.6, ADX=29.9, ATR\u22482.05%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.882761+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.191618+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "risk_off",
           "ema_20": 144.83895245436509,
@@ -237,8 +237,8 @@
         "summary": "QQQ 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=41.4, ADX=26.3, ATR\u22480.74%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.645935+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.934423+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 661.3516042201854,
@@ -263,8 +263,8 @@
         "summary": "SPY 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=40.1, ADX=24.5, ATR\u22480.46%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.561959+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.853321+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 733.0000746184353,
@@ -289,8 +289,8 @@
         "summary": "UNH 1h: rule-based outlook is sideways over the next ~1h (confidence 92%, expected move +0.00%). Trend=trending_bullish, RSI=54.8, ADX=31.4, ATR\u22480.86%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.477657+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.772285+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
           "ema_20": 361.4433853674631,
@@ -315,8 +315,8 @@
         "summary": "XOM 1h: rule-based outlook is sideways over the next ~1h (confidence 70%, expected move +0.00%). Trend=low_volatility, RSI=51.6, ADX=14.5, ATR\u22480.53%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.222002+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.522785+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "low_volatility",
           "ema_20": 162.1556602352664,
@@ -343,8 +343,8 @@
         "summary": "QQQ 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=41.4, ADX=26.3, ATR\u22480.74%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.645935+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.934423+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 661.3516042201854,
@@ -369,8 +369,8 @@
         "summary": "SPY 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=40.1, ADX=24.5, ATR\u22480.46%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.561959+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.853321+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 733.0000746184353,
@@ -395,8 +395,8 @@
         "summary": "UNH 1h: rule-based outlook is sideways over the next ~1h (confidence 92%, expected move +0.00%). Trend=trending_bullish, RSI=54.8, ADX=31.4, ATR\u22480.86%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.477657+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.772285+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
           "ema_20": 361.4433853674631,
@@ -421,8 +421,8 @@
         "summary": "JNJ 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.34%). Trend=sideways, RSI=51.6, ADX=20.9, ATR\u22480.68%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.391975+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.688133+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 267.40073597881104,
@@ -447,8 +447,8 @@
         "summary": "CVX 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=45.3, ADX=24.3, ATR\u22480.54%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.307169+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.605571+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 212.8751113279243,
@@ -473,8 +473,8 @@
         "summary": "XOM 1h: rule-based outlook is sideways over the next ~1h (confidence 70%, expected move +0.00%). Trend=low_volatility, RSI=51.6, ADX=14.5, ATR\u22480.53%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.222002+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.522785+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "low_volatility",
           "ema_20": 162.1556602352664,
@@ -499,8 +499,8 @@
         "summary": "GS 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.42%). Trend=trending_bearish, RSI=36.6, ADX=30.0, ATR\u22480.84%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.136592+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.437960+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 832.0527246862123,
@@ -525,8 +525,8 @@
         "summary": "JPM 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.31%). Trend=trending_bearish, RSI=39.6, ADX=27.9, ATR\u22480.63%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:46.052428+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.355911+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 320.49875017627585,
@@ -551,8 +551,8 @@
         "summary": "AMD 1h: rule-based outlook is sideways over the next ~1h (confidence 76%, expected move +0.00%). Trend=sideways, RSI=45.1, ADX=23.5, ATR\u22482.24%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.967235+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.273166+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
           "ema_20": 459.64564750796006,
@@ -577,8 +577,8 @@
         "summary": "NVDA 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -1.02%). Trend=risk_off, RSI=32.6, ADX=29.9, ATR\u22482.05%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.882761+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.191618+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "risk_off",
           "ema_20": 144.83895245436509,
@@ -603,8 +603,8 @@
         "summary": "MSFT 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.47%). Trend=risk_off, RSI=27.5, ADX=44.3, ATR\u22480.94%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.792196+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.109077+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "risk_off",
           "ema_20": 461.6306178282922,
@@ -629,8 +629,8 @@
         "summary": "AAPL 1h: rule-based outlook is down over the next ~1h (confidence 92%, expected move -0.30%). Trend=trending_bearish, RSI=38.7, ADX=25.6, ATR\u22480.59%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v1",
         "source": "hourly_predict",
-        "created_at": "2026-12-05T01:51:45.706039+00:00",
-        "next_update_at": "2026-12-05T02:15:00+00:00",
+        "created_at": "2026-12-05T10:48:33.024292+00:00",
+        "next_update_at": "2026-12-05T11:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bearish",
           "ema_20": 347.61559691500224,
@@ -2126,7 +2126,7 @@
           "high": 350.9198913574219,
           "low": 346.82501220703125,
           "close": 347.5736083984375,
-          "volume": 12483847.0
+          "volume": 8327807.0
         },
         {
           "time": 1796398200,
@@ -2134,7 +2134,7 @@
           "high": 348.3800048828125,
           "low": 346.70001220703125,
           "close": 347.4700927734375,
-          "volume": 13113925.0
+          "volume": 2961230.0
         },
         {
           "time": 1796401800,
@@ -2142,7 +2142,7 @@
           "high": 348.82501220703125,
           "low": 346.95001220703125,
           "close": 347.8746032714844,
-          "volume": 2135750.0
+          "volume": 2135628.0
         },
         {
           "time": 1796405400,
@@ -2158,7 +2158,7 @@
           "high": 346.55999755859375,
           "low": 345.6000061035156,
           "close": 345.7699890136719,
-          "volume": 17803029.0
+          "volume": 1729519.0
         },
         {
           "time": 1796412600,
@@ -2166,7 +2166,7 @@
           "high": 346.1400146484375,
           "low": 344.2699890136719,
           "close": 344.5801086425781,
-          "volume": 2606981.0
+          "volume": 2606665.0
         },
         {
           "time": 1796416200,
@@ -2174,7 +2174,7 @@
           "high": 346.75,
           "low": 344.489990234375,
           "close": 345.69000244140625,
-          "volume": 3743116.0
+          "volume": 3740597.0
         }
       ]
     },
@@ -3585,7 +3585,7 @@
           "high": 459.1600036621094,
           "low": 451.3699951171875,
           "close": 452.42999267578125,
-          "volume": 8631261.0
+          "volume": 6665258.0
         },
         {
           "time": 1796398200,
@@ -3593,7 +3593,7 @@
           "high": 454.6600036621094,
           "low": 450.79998779296875,
           "close": 452.9200134277344,
-          "volume": 3249666.0
+          "volume": 3249622.0
         },
         {
           "time": 1796401800,
@@ -3601,7 +3601,7 @@
           "high": 453.79998779296875,
           "low": 451.3800048828125,
           "close": 451.635009765625,
-          "volume": 12753660.0
+          "volume": 1977933.0
         },
         {
           "time": 1796405400,
@@ -3609,7 +3609,7 @@
           "high": 451.6199951171875,
           "low": 448.70001220703125,
           "close": 449.32000732421875,
-          "volume": 1974681.0
+          "volume": 1951775.0
         },
         {
           "time": 1796409000,
@@ -3617,7 +3617,7 @@
           "high": 450.6600036621094,
           "low": 447.4200134277344,
           "close": 450.489990234375,
-          "volume": 2464646.0
+          "volume": 2456972.0
         },
         {
           "time": 1796412600,
@@ -3625,7 +3625,7 @@
           "high": 451.1000061035156,
           "low": 446.20001220703125,
           "close": 447.0950012207031,
-          "volume": 2607870.0
+          "volume": 2607688.0
         },
         {
           "time": 1796416200,
@@ -5044,7 +5044,7 @@
           "high": 141.17999267578125,
           "low": 136.50999450683594,
           "close": 137.50990295410156,
-          "volume": 205473946.0
+          "volume": 124024410.0
         },
         {
           "time": 1796398200,
@@ -5052,7 +5052,7 @@
           "high": 138.5399932861328,
           "low": 136.7100067138672,
           "close": 138.4499969482422,
-          "volume": 936092581.0
+          "volume": 46363447.0
         },
         {
           "time": 1796401800,
@@ -5060,7 +5060,7 @@
           "high": 140.0,
           "low": 138.0,
           "close": 138.84010314941406,
-          "volume": 934318278.0
+          "volume": 31758810.0
         },
         {
           "time": 1796405400,
@@ -5068,7 +5068,7 @@
           "high": 139.2899932861328,
           "low": 137.88999938964844,
           "close": 139.02999877929688,
-          "volume": 660030103.0
+          "volume": 21289259.0
         },
         {
           "time": 1796409000,
@@ -5076,7 +5076,7 @@
           "high": 139.52999877929688,
           "low": 138.80239868164062,
           "close": 139.07989501953125,
-          "volume": 263767921.0
+          "volume": 22197250.0
         },
         {
           "time": 1796412600,
@@ -5084,7 +5084,7 @@
           "high": 139.69000244140625,
           "low": 137.22000122070312,
           "close": 137.5399932861328,
-          "volume": 29193886.0
+          "volume": 29193826.0
         },
         {
           "time": 1796416200,
@@ -5092,7 +5092,7 @@
           "high": 139.49000549316406,
           "low": 137.22999572753906,
           "close": 138.6300048828125,
-          "volume": 27799496.0
+          "volume": 27799264.0
         }
       ]
     },
@@ -6503,7 +6503,7 @@
           "high": 465.24798583984375,
           "low": 443.29998779296875,
           "close": 445.364990234375,
-          "volume": 10060271.0
+          "volume": 10059679.0
         },
         {
           "time": 1796398200,
@@ -6511,7 +6511,7 @@
           "high": 450.8999938964844,
           "low": 441.3500061035156,
           "close": 450.3550109863281,
-          "volume": 4007876.0
+          "volume": 4007633.0
         },
         {
           "time": 1796401800,
@@ -6519,7 +6519,7 @@
           "high": 454.6487121582031,
           "low": 448.2200012207031,
           "close": 450.41290283203125,
-          "volume": 3212430.0
+          "volume": 3212343.0
         },
         {
           "time": 1796405400,
@@ -6527,7 +6527,7 @@
           "high": 450.8800048828125,
           "low": 445.0,
           "close": 450.7699890136719,
-          "volume": 2274052.0
+          "volume": 2273801.0
         },
         {
           "time": 1796409000,
@@ -6535,7 +6535,7 @@
           "high": 454.12939453125,
           "low": 449.1000061035156,
           "close": 453.57000732421875,
-          "volume": 3242077.0
+          "volume": 3207495.0
         },
         {
           "time": 1796412600,
@@ -6543,7 +6543,7 @@
           "high": 456.44000244140625,
           "low": 448.30999755859375,
           "close": 449.8599853515625,
-          "volume": 3874414.0
+          "volume": 3874307.0
         },
         {
           "time": 1796416200,
@@ -7962,7 +7962,7 @@
           "high": 322.505615234375,
           "low": 318.3900146484375,
           "close": 318.510009765625,
-          "volume": 811102.0
+          "volume": 810842.0
         },
         {
           "time": 1796398200,
@@ -7970,7 +7970,7 @@
           "high": 319.6600036621094,
           "low": 318.3900146484375,
           "close": 319.19000244140625,
-          "volume": 471315.0
+          "volume": 471206.0
         },
         {
           "time": 1796401800,
@@ -7978,7 +7978,7 @@
           "high": 319.7900085449219,
           "low": 318.55999755859375,
           "close": 319.2200012207031,
-          "volume": 480652.0
+          "volume": 480613.0
         },
         {
           "time": 1796405400,
@@ -8002,7 +8002,7 @@
           "high": 319.4551086425781,
           "low": 316.5,
           "close": 316.6300048828125,
-          "volume": 564678.0
+          "volume": 564611.0
         },
         {
           "time": 1796416200,
@@ -8010,7 +8010,7 @@
           "high": 318.20001220703125,
           "low": 316.6000061035156,
           "close": 317.7099914550781,
-          "volume": 846416.0
+          "volume": 846376.0
         }
       ]
     },
@@ -9421,7 +9421,7 @@
           "high": 839.8505249023438,
           "low": 822.219970703125,
           "close": 823.0700073242188,
-          "volume": 363784.0
+          "volume": 363758.0
         },
         {
           "time": 1796398200,
@@ -9429,7 +9429,7 @@
           "high": 827.989990234375,
           "low": 822.4400024414062,
           "close": 825.8800048828125,
-          "volume": 190103.0
+          "volume": 190080.0
         },
         {
           "time": 1796401800,
@@ -9437,7 +9437,7 @@
           "high": 827.4099731445312,
           "low": 823.9400024414062,
           "close": 825.5,
-          "volume": 135651.0
+          "volume": 135625.0
         },
         {
           "time": 1796405400,
@@ -9445,7 +9445,7 @@
           "high": 826.4299926757812,
           "low": 821.0,
           "close": 822.2849731445312,
-          "volume": 1044972.0
+          "volume": 210437.0
         },
         {
           "time": 1796409000,
@@ -9453,7 +9453,7 @@
           "high": 824.0900268554688,
           "low": 820.8099975585938,
           "close": 823.7750244140625,
-          "volume": 170545.0
+          "volume": 133953.0
         },
         {
           "time": 1796412600,
@@ -9461,7 +9461,7 @@
           "high": 825.1400146484375,
           "low": 813.77001953125,
           "close": 814.9099731445312,
-          "volume": 248902.0
+          "volume": 248899.0
         },
         {
           "time": 1796416200,
@@ -9469,7 +9469,7 @@
           "high": 820.9299926757812,
           "low": 814.6599731445312,
           "close": 819.489990234375,
-          "volume": 290758.0
+          "volume": 290701.0
         }
       ]
     },
@@ -10880,7 +10880,7 @@
           "high": 162.16000366210938,
           "low": 160.68499755859375,
           "close": 161.42999267578125,
-          "volume": 1657368.0
+          "volume": 1564837.0
         },
         {
           "time": 1796398200,
@@ -10888,7 +10888,7 @@
           "high": 162.36000061035156,
           "low": 161.42120361328125,
           "close": 162.1663055419922,
-          "volume": 1026932.0
+          "volume": 1026605.0
         },
         {
           "time": 1796401800,
@@ -10896,7 +10896,7 @@
           "high": 162.72000122070312,
           "low": 162.1199951171875,
           "close": 162.27999877929688,
-          "volume": 713557.0
+          "volume": 713367.0
         },
         {
           "time": 1796405400,
@@ -10904,7 +10904,7 @@
           "high": 162.68499755859375,
           "low": 162.24000549316406,
           "close": 162.30999755859375,
-          "volume": 517781.0
+          "volume": 517780.0
         },
         {
           "time": 1796409000,
@@ -10912,7 +10912,7 @@
           "high": 162.36000061035156,
           "low": 161.6923065185547,
           "close": 161.93499755859375,
-          "volume": 1109854.0
+          "volume": 1109721.0
         },
         {
           "time": 1796412600,
@@ -10920,7 +10920,7 @@
           "high": 162.22999572753906,
           "low": 161.7205047607422,
           "close": 161.89999389648438,
-          "volume": 947193.0
+          "volume": 946588.0
         },
         {
           "time": 1796416200,
@@ -10928,7 +10928,7 @@
           "high": 162.4499969482422,
           "low": 161.83999633789062,
           "close": 162.27000427246094,
-          "volume": 1929658.0
+          "volume": 1929637.0
         }
       ]
     },
@@ -12339,7 +12339,7 @@
           "high": 213.30499267578125,
           "low": 210.99000549316406,
           "close": 211.1199951171875,
-          "volume": 1056400.0
+          "volume": 1056268.0
         },
         {
           "time": 1796398200,
@@ -12347,7 +12347,7 @@
           "high": 211.58999633789062,
           "low": 210.75,
           "close": 211.39500427246094,
-          "volume": 512226.0
+          "volume": 511940.0
         },
         {
           "time": 1796401800,
@@ -12355,7 +12355,7 @@
           "high": 212.0,
           "low": 211.33999633789062,
           "close": 211.60000610351562,
-          "volume": 2121805.0
+          "volume": 323927.0
         },
         {
           "time": 1796405400,
@@ -12363,7 +12363,7 @@
           "high": 212.375,
           "low": 211.50999450683594,
           "close": 212.1199951171875,
-          "volume": 342349.0
+          "volume": 342319.0
         },
         {
           "time": 1796409000,
@@ -12371,7 +12371,7 @@
           "high": 212.30999755859375,
           "low": 211.81500244140625,
           "close": 212.22999572753906,
-          "volume": 344611.0
+          "volume": 344456.0
         },
         {
           "time": 1796412600,
@@ -12379,7 +12379,7 @@
           "high": 212.72999572753906,
           "low": 212.2169952392578,
           "close": 212.42999267578125,
-          "volume": 553446.0
+          "volume": 553242.0
         },
         {
           "time": 1796416200,
@@ -13798,7 +13798,7 @@
           "high": 271.1160888671875,
           "low": 266.0,
           "close": 270.45001220703125,
-          "volume": 3083166.0
+          "volume": 1390236.0
         },
         {
           "time": 1796398200,
@@ -13806,7 +13806,7 @@
           "high": 270.8699951171875,
           "low": 268.260009765625,
           "close": 268.5199890136719,
-          "volume": 3799938.0
+          "volume": 628693.0
         },
         {
           "time": 1796401800,
@@ -13814,7 +13814,7 @@
           "high": 268.6600036621094,
           "low": 267.07000732421875,
           "close": 267.0950012207031,
-          "volume": 723277.0
+          "volume": 723237.0
         },
         {
           "time": 1796405400,
@@ -13822,7 +13822,7 @@
           "high": 268.3846130371094,
           "low": 266.7925109863281,
           "close": 267.0899963378906,
-          "volume": 3368159.0
+          "volume": 368738.0
         },
         {
           "time": 1796409000,
@@ -13830,7 +13830,7 @@
           "high": 268.1000061035156,
           "low": 267.07501220703125,
           "close": 267.2850036621094,
-          "volume": 688832.0
+          "volume": 688802.0
         },
         {
           "time": 1796412600,
@@ -13838,7 +13838,7 @@
           "high": 268.2200012207031,
           "low": 267.1099853515625,
           "close": 268.05999755859375,
-          "volume": 480546.0
+          "volume": 480543.0
         },
         {
           "time": 1796416200,
@@ -15257,7 +15257,7 @@
           "high": 370.831787109375,
           "low": 363.4800109863281,
           "close": 367.5400085449219,
-          "volume": 1544809.0
+          "volume": 1544765.0
         },
         {
           "time": 1796398200,
@@ -15273,7 +15273,7 @@
           "high": 366.5199890136719,
           "low": 364.82000732421875,
           "close": 365.92999267578125,
-          "volume": 285766.0
+          "volume": 285743.0
         },
         {
           "time": 1796405400,
@@ -15281,7 +15281,7 @@
           "high": 366.7300109863281,
           "low": 365.4800109863281,
           "close": 366.0,
-          "volume": 313361.0
+          "volume": 313328.0
         },
         {
           "time": 1796409000,
@@ -15289,7 +15289,7 @@
           "high": 366.4150085449219,
           "low": 363.6300048828125,
           "close": 363.71990966796875,
-          "volume": 376295.0
+          "volume": 376183.0
         },
         {
           "time": 1796412600,
@@ -15297,7 +15297,7 @@
           "high": 363.8699951171875,
           "low": 361.3699951171875,
           "close": 361.92999267578125,
-          "volume": 551385.0
+          "volume": 551368.0
         },
         {
           "time": 1796416200,
@@ -16716,7 +16716,7 @@
           "high": 736.2000122070312,
           "low": 728.9199829101562,
           "close": 730.0700073242188,
-          "volume": 34572217.0
+          "volume": 12164675.0
         },
         {
           "time": 1796398200,
@@ -16724,7 +16724,7 @@
           "high": 731.8499755859375,
           "low": 729.4199829101562,
           "close": 731.4000244140625,
-          "volume": 36683727.0
+          "volume": 6129729.0
         },
         {
           "time": 1796401800,
@@ -16732,7 +16732,7 @@
           "high": 732.7899780273438,
           "low": 730.3200073242188,
           "close": 730.9692993164062,
-          "volume": 21582825.0
+          "volume": 2876971.0
         },
         {
           "time": 1796405400,
@@ -16740,7 +16740,7 @@
           "high": 730.9550170898438,
           "low": 727.4500122070312,
           "close": 728.739990234375,
-          "volume": 27327837.0
+          "volume": 4612018.0
         },
         {
           "time": 1796409000,
@@ -16748,7 +16748,7 @@
           "high": 729.9099731445312,
           "low": 728.1699829101562,
           "close": 729.3699951171875,
-          "volume": 3817713.0
+          "volume": 3337773.0
         },
         {
           "time": 1796412600,
@@ -16756,7 +16756,7 @@
           "high": 730.0285034179688,
           "low": 725.6649780273438,
           "close": 726.3499755859375,
-          "volume": 8456212.0
+          "volume": 8456204.0
         },
         {
           "time": 1796416200,
@@ -16764,7 +16764,7 @@
           "high": 729.27001953125,
           "low": 726.25,
           "close": 728.1599731445312,
-          "volume": 10005513.0
+          "volume": 10003851.0
         }
       ]
     },
@@ -18175,7 +18175,7 @@
           "high": 663.9000244140625,
           "low": 653.6599731445312,
           "close": 655.1799926757812,
-          "volume": 15858086.0
+          "volume": 15857961.0
         },
         {
           "time": 1796398200,
@@ -18183,7 +18183,7 @@
           "high": 658.7000122070312,
           "low": 654.27001953125,
           "close": 658.4324951171875,
-          "volume": 117939780.0
+          "volume": 5420817.0
         },
         {
           "time": 1796401800,
@@ -18191,7 +18191,7 @@
           "high": 660.6599731445312,
           "low": 656.739990234375,
           "close": 657.885009765625,
-          "volume": 163141189.0
+          "volume": 3724021.0
         },
         {
           "time": 1796405400,
@@ -18199,7 +18199,7 @@
           "high": 657.8300170898438,
           "low": 653.5700073242188,
           "close": 655.8800048828125,
-          "volume": 31130313.0
+          "volume": 4377673.0
         },
         {
           "time": 1796409000,
@@ -18207,7 +18207,7 @@
           "high": 657.7899780273438,
           "low": 655.344970703125,
           "close": 657.169921875,
-          "volume": 3649099.0
+          "volume": 3648745.0
         },
         {
           "time": 1796412600,
@@ -18215,7 +18215,7 @@
           "high": 658.1199951171875,
           "low": 652.0604858398438,
           "close": 652.9000244140625,
-          "volume": 6665637.0
+          "volume": 6665409.0
         },
         {
           "time": 1796416200,
