@@ -177,7 +177,7 @@ def build_snapshot(store: Store, timeframe: str = "1h") -> dict[str, Any]:
             "predictions": {
                 "latest": latest_predictions,
                 "history": prediction_history,
-                "model": "indicator_score_v1",
+                "model": latest_predictions[0]["model"] if latest_predictions else "indicator_score_v2",
                 "horizon": "1h",
                 "executes_trades": False,
             },

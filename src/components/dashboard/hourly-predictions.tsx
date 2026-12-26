@@ -48,13 +48,13 @@ export function HourlyPredictions({ snapshot, focusSymbol }: Props) {
             Focus · {focus.symbol}
           </p>
           <div className="mt-1 flex flex-wrap items-baseline gap-3">
-            <DirectionBadge direction={focus.direction} />
+            <DirectionBadge direction={focus.drivers?.abstain ? "No trade" : focus.direction} />
             <span className="font-mono text-ink">
-              {(focus.confidence * 100).toFixed(0)}% conf
+              {focus.confidence.toFixed(2)}
             </span>
             <span className="font-mono text-slateui">{formatMoney(focus.last_close)}</span>
           </div>
-          <p className="mt-2 text-sm text-slateui">{focus.summary}</p>
+          <p className="mt-2 text-sm text-slateui">Uncalibrated heuristic score · 0 to 1. No orders are placed.</p>
         </div>
       ) : (
         <p className="mt-4 text-sm text-slateui">
@@ -70,7 +70,7 @@ export function HourlyPredictions({ snapshot, focusSymbol }: Props) {
               <tr>
                 <th className="pb-2">Symbol</th>
                 <th className="pb-2">Direction</th>
-                <th className="pb-2">Conf</th>
+                <th className="pb-2">Score</th>
                 <th className="pb-2">Price</th>
                 <th className="pb-2">As of</th>
                 <th className="pb-2">Next update</th>
@@ -86,10 +86,10 @@ export function HourlyPredictions({ snapshot, focusSymbol }: Props) {
                 >
                   <td className="py-2 font-medium text-ink">{p.symbol}</td>
                   <td className="py-2">
-                    <DirectionBadge direction={p.direction} />
+                    <DirectionBadge direction={p.drivers?.abstain ? "No trade" : p.direction} />
                   </td>
                   <td className="py-2 font-mono text-ink">
-                    {(p.confidence * 100).toFixed(0)}%
+                    {p.confidence.toFixed(2)}
                   </td>
                   <td className="py-2 font-mono text-slateui">
                     {formatMoney(p.last_close)}
@@ -117,7 +117,7 @@ export function HourlyPredictions({ snapshot, focusSymbol }: Props) {
               <li key={`${p.id ?? p.symbol}-${p.created_at}`} className="font-mono text-xs">
                 {formatWhen(p.created_at)} · {p.symbol} ·{" "}
                 <span className={directionTone(p.direction)}>{p.direction}</span> ·{" "}
-                {(p.confidence * 100).toFixed(0)}%
+                {p.confidence.toFixed(2)}
               </li>
             ))}
           </ul>

@@ -1,5 +1,8 @@
 # TrendLab
 
+Source components use AGPL-3.0-only and Apache-2.0. See [LICENSE](LICENSE)
+for the file mapping and [licensing guidance](docs/LICENSING.md) for scope.
+
 We're building a paper-trading sandbox to test whether simple trend-following rules hold up on a small equities universe. Four deterministic agents each manage a simulated **$10,000** book across a fixed 12-symbol set. A fifth **research LLM** (free-tier cloud, local Ollama, or a rule-based fallback) reads Python-verified analytics and proposes experiment ideas — it **never** places orders.
 
 The default stack aims for low or zero ongoing cost: Vercel Hobby for the dashboard, GitHub Actions for workers, optional free-tier market data and LLMs, SQLite locally, optional Supabase. That is a cost posture, not a performance claim.

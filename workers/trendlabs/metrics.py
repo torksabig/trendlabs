@@ -49,7 +49,7 @@ def sortino_ratio(returns: pd.Series, periods_per_year: float) -> float | None:
     downside = returns[returns < 0]
     if downside.empty:
         return None
-    downside_std = float(downside.std(ddof=1))
+    downside_std = math.sqrt(float(returns.clip(upper=0).pow(2).mean()))
     if downside_std <= 0 or not math.isfinite(downside_std):
         return None
     mu = float(returns.mean())

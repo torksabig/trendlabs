@@ -1,0 +1,29 @@
+TrendLab licensing
+==================
+
+Unless a file is expressly identified below or carries its own license,
+original TrendLab source code is licensed under the GNU Affero General
+Public License, version 3 only (AGPL-3.0-only).
+The full text is in LICENSES/AGPL-3.0.txt.
+
+The following original source files are licensed under the Apache License,
+Version 2.0 (Apache-2.0). The full text is in LICENSES/Apache-2.0.txt.
+
+  workers/trendlabs/indicators.py
+  workers/trendlabs/features.py
+  workers/trendlabs/metrics.py
+  workers/trendlabs/backtest.py
+  workers/trendlabs/walk_forward.py
+  workers/trendlabs/prediction_eval.py
+  workers/trendlabs/prediction/
+  workers/trendlabs/test_backtest.py
+  workers/trendlabs/test_walk_forward.py
+  workers/trendlabs/test_metrics.py
+  workers/trendlabs/test_prediction_engine.py
+  workers/trendlabs/test_prediction_eval.py
+
+These terms apply only to material for which the project has the rights to
+grant the relevant license. Third-party components retain their own terms.
+Market data, generated datasets, model weights and third-party material are
+excluded from this grant unless separately licensed by their rights holders.
+See docs/LICENSING.md for scope and contribution guidance.

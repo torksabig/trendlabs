@@ -86,7 +86,7 @@ def make_labels(
     df: pd.DataFrame,
     *,
     horizon: int = 1,
-    band: float = 0.001,
+    band: float = 0.003,
 ) -> pd.Series:
     """Forward return classification: up / down / sideways. Label uses future bars only via shift(-h)."""
     fwd = df["close"].astype(float).shift(-horizon) / df["close"].astype(float) - 1.0
@@ -101,7 +101,7 @@ def dataset_from_candles(
     candles: pd.DataFrame,
     *,
     horizon: int = 1,
-    band: float = 0.001,
+    band: float = 0.003,
     min_history: int = 60,
 ) -> tuple[pd.DataFrame, pd.Series, pd.DataFrame]:
     """Return X, y, and meta frame (ts/close) with NaNs dropped. No shuffle."""
@@ -132,12 +132,7 @@ def dataset_from_candles(
 
 
 def default_band(timeframe: str) -> float:
-    return {
-        "15m": 0.0005,
-        "1h": 0.0008,
-        "4h": 0.0015,
-        "1d": 0.002,
-    }.get(timeframe, 0.001)
+    return 0.003  # 1.5 times default round-trip friction
 
 
 def feature_importance_frame(booster_or_model: Any, feature_names: list[str]) -> list[dict[str, Any]]:

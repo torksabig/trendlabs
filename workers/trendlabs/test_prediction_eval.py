@@ -50,8 +50,9 @@ class PredictionEvalUnitTests(unittest.TestCase):
         )
         self.assertIsNotNone(move)
         self.assertGreater(move, 0)
-        self.assertEqual(direction_from_move(0.2), "up")
-        self.assertEqual(direction_from_move(-0.2), "down")
+        self.assertEqual(direction_from_move(0.2), "sideways")
+        self.assertEqual(direction_from_move(0.31), "up")
+        self.assertEqual(direction_from_move(-0.31), "down")
         self.assertEqual(direction_from_move(0.01), "sideways")
 
     def test_calibration_buckets(self) -> None:

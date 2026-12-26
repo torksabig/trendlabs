@@ -49,7 +49,7 @@ class DecideTests(unittest.TestCase):
     def test_accept_on_sharpe_lift(self) -> None:
         decision, reasons = decide(
             {"mean_fold_sharpe": 0.5, "max_drawdown_pct": -10.0, "trade_count": 40},
-            {"mean_fold_sharpe": 0.8, "max_drawdown_pct": -9.0, "trade_count": 30},
+            {"profit_factor": 1.2, "total_return_pct": 2, "mean_fold_sharpe": 0.8, "max_drawdown_pct": -9.0, "trade_count": 30},
             criteria=AcceptanceCriteria(min_trades=10, min_sharpe_lift=0.15),
             fold_comparisons=[
                 {"variant_ge_control": True},

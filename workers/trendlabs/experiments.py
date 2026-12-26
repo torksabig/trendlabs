@@ -32,10 +32,10 @@ Decision = Literal["accept", "reject", "insufficient"]
 
 @dataclass(frozen=True)
 class AcceptanceCriteria:
-    min_trades: int = 12
+    min_trades: int = 50
     min_sharpe_lift: float = 0.15
     max_drawdown_worsen_pp: float = 3.0  # percentage points worse DD allowed
-    min_fold_win_rate: float = 0.5  # fraction of folds where variant Sharpe >= control
+    min_fold_win_rate: float = 0.6  # fraction of folds where variant Sharpe >= control
 
 
 @dataclass
@@ -158,6 +158,8 @@ def decide(
         reasons.append("missing Sharpe on control or variant")
         return "insufficient", reasons
 
+    if float(v_sharpe) <= 0:
+        reasons.append("Non-positive variant Sharpe")
     lift = float(v_sharpe) - float(c_sharpe)
     if lift < criteria.min_sharpe_lift:
         reasons.append(
@@ -188,6 +190,10 @@ def decide(
     if reasons:
         return "reject", reasons
 
+    if not fold_comparisons or any(variant_metrics.get(k) is None for k in ("profit_factor", "total_return_pct")):
+        return "insufficient", ["Missing folds or net profitability metrics"]
+    if not (variant_metrics["profit_factor"] >= 1.15 and variant_metrics["total_return_pct"] > 0):
+        return "reject", ["Requires positive net return and profit factor >= 1.15"]
     reasons.append(
         f"OOS Sharpe lift {lift:.3f}; trades={v_trades}; "
         f"DD control={c_dd:.2f}% variant={v_dd:.2f}%"
@@ -389,7 +395,7 @@ def main() -> int:
         help="Run one catalog id (default: run all catalog experiments)",
     )
     parser.add_argument("--list", action="store_true", help="List catalog experiments and exit")
-    parser.add_argument("--min-trades", type=int, default=12)
+    parser.add_argument("--min-trades", type=int, default=50)
     parser.add_argument("--min-sharpe-lift", type=float, default=0.15)
     args = parser.parse_args()
 

@@ -97,7 +97,7 @@ def realized_move_pct(
     return (close / base - 1.0) * 100.0
 
 
-def direction_from_move(move_pct: float | None, *, band: float = 0.05) -> str | None:
+def direction_from_move(move_pct: float | None, *, band: float = 0.30) -> str | None:
     if move_pct is None:
         return None
     if move_pct > band:

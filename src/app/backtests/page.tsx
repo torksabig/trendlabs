@@ -221,7 +221,7 @@ export default async function BacktestsPage() {
                 <th className="pb-2">OOS Sharpe</th>
                 <th className="pb-2">Mean fold Sharpe</th>
                 <th className="pb-2">Max DD</th>
-                <th className="pb-2">α</th>
+                <th className="pb-2">Unadjusted excess return</th>
                 <th className="pb-2">Trades</th>
               </tr>
             </thead>
@@ -307,7 +307,7 @@ export default async function BacktestsPage() {
                   <th className="pb-2">Max DD</th>
                   <th className="pb-2">Win%</th>
                   <th className="pb-2">PF</th>
-                  <th className="pb-2">α vs {bt.benchmark_symbol}</th>
+                  <th className="pb-2">Unadjusted excess return vs {bt.benchmark_symbol}</th>
                   <th className="pb-2">Trades</th>
                   <th className="pb-2">Exposure</th>
                 </tr>

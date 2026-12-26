@@ -137,12 +137,14 @@ def predict_symbol(
     else:
         expected_move_pct = 0.0
 
+    drivers["raw_direction"] = direction
+    drivers["abstain"] = abs(expected_move_pct) <= 0.30
     drivers["expected_move_pct"] = expected_move_pct
     drivers["score"] = score
 
     summary = (
         f"{symbol} {timeframe}: rule-based outlook is {direction} over the next ~1h "
-        f"(confidence {confidence:.0%}, expected move {expected_move_pct:+.2f}%). Trend={trend}"
+        f"(heuristic score {confidence:.2f}, half-ATR estimate {expected_move_pct:+.2f}%). Trend={trend}"
         + (f", RSI={rsi14:.1f}" if rsi14 is not None else "")
         + (f", ADX={adx14:.1f}" if adx14 is not None else "")
         + (f", ATR≈{atr_pct:.2f}%" if atr_pct is not None else "")
@@ -159,7 +161,7 @@ def predict_symbol(
         "last_close": close,
         "drivers": drivers,
         "summary": summary,
-        "model": "indicator_score_v1",
+        "model": "indicator_score_v2",
         "source": "hourly_predict",
         "created_at": created.isoformat(),
         "next_update_at": next_update.isoformat(),

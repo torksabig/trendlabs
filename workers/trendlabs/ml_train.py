@@ -60,6 +60,9 @@ def train_symbol(
         raise RuntimeError(f"{symbol} {timeframe}: feature rows {len(X)} too small")
 
     train_idx, test_idx = _time_split(len(X), test_frac=test_frac)
+    if horizon < 1 or len(train_idx) - horizon < 30:
+        raise ValueError("Invalid horizon or insufficient rows after purge")
+    train_idx = train_idx[:-horizon]
     X_train = X.iloc[train_idx].reset_index(drop=True)
     y_train = y.iloc[train_idx].reset_index(drop=True)
     X_test = X.iloc[test_idx].reset_index(drop=True)
