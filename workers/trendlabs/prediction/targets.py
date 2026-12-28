@@ -56,6 +56,8 @@ def attach_targets(df: pd.DataFrame, *, horizon: int = HORIZON_DAYS, vol_window:
     out = df.copy()
     out["log_ret"] = daily_log_returns(out["close"])
     out["sigma_20"] = sigma_at_t(out["log_ret"], window=vol_window)
+    if "ts" in out:
+        out["label_end_ts"] = out["ts"].shift(-horizon)
     out["R"] = actionable_return(out["open"], out["close"], horizon=horizon)
     out["z"] = volatility_normalized_z(out["R"], out["sigma_20"], horizon=horizon)
     return out

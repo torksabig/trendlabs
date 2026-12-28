@@ -199,9 +199,10 @@ class GoogleGeminiProvider(LLMProvider):
     id = "google"
     label = "Google AI Studio (Gemini)"
 
-    def __init__(self) -> None:
+    def __init__(self, *, max_output_tokens: int | None = None) -> None:
         self._api_key = (config.GOOGLE_AI_API_KEY or "").strip()
         self._model = config.GOOGLE_AI_MODEL
+        self._max_output_tokens = max_output_tokens
 
     def is_configured(self) -> bool:
         return bool(self._api_key)
@@ -225,23 +226,24 @@ class GoogleGeminiProvider(LLMProvider):
                 "responseMimeType": "application/json",
             },
         }
+        if self._max_output_tokens is not None:
+            body["generationConfig"]["maxOutputTokens"] = self._max_output_tokens
         try:
             resp = requests.post(
                 url,
-                params={"key": self._api_key},
-                headers={"Content-Type": "application/json"},
+                headers={"Content-Type": "application/json", "x-goog-api-key": self._api_key},
                 json=body,
                 timeout=90,
             )
         except requests.RequestException as exc:
-            raise LLMError(f"Network error: {exc}") from exc
+            raise LLMError("Gemini network error") from None
 
         if resp.status_code == 429:
             raise LLMError("Rate limited (429)")
         if resp.status_code in {401, 403}:
             raise LLMError(f"Auth failed ({resp.status_code})")
         if resp.status_code >= 400:
-            raise LLMError(f"HTTP {resp.status_code}: {(resp.text or '')[:300]}")
+            raise LLMError(f"Gemini HTTP {resp.status_code}")
 
         payload = resp.json()
         candidates = payload.get("candidates") or []

@@ -8,6 +8,8 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
+from trendlabs.trendlab_upgrades import compute_benchmark_analytics
+
 
 TRADING_DAYS = 252
 
@@ -168,6 +170,12 @@ def compute_metrics(
             "exposure_pct": None,
             "benchmark_return_pct": None,
             "alpha_pct": None,
+            "capm_alpha_annual_pct": None,
+            "beta": None,
+            "annual_excess_return_pct": None,
+            "tracking_error_pct": None,
+            "information_ratio": None,
+            "benchmark_paired_observations": 0,
             **trade_stats([]),
         }
 
@@ -186,11 +194,25 @@ def compute_metrics(
 
     bench_ret = None
     alpha = None
+    analytics = compute_benchmark_analytics(pd.Series(dtype=float), pd.Series(dtype=float))
     if benchmark_curve:
         bdf = _equity_frame(benchmark_curve)
-        if len(bdf) >= 2 and float(bdf["equity"].iloc[0]) > 0:
-            bench_ret = float(bdf["equity"].iloc[-1] / bdf["equity"].iloc[0] - 1.0)
-            alpha = total_return - bench_ret
+        # Match levels *before* taking returns, so both sides cover identical intervals.
+        aligned = pd.concat([df.set_index("ts")["equity"].rename("strategy"),
+                             bdf.set_index("ts")["equity"].rename("benchmark")],
+                            join="inner", axis=1).dropna()
+        # Exclude gaps which aggregate unequal numbers of original bars from annualized stats.
+        # Only paired consecutive original observations are a single comparable period.
+        if len(aligned) >= 2:
+            periods = aligned.pct_change(fill_method=None)
+            strategy_pos = df.set_index("ts").assign(idx=np.arange(len(df)))["idx"].reindex(aligned.index)
+            bench_pos = bdf.set_index("ts").assign(idx=np.arange(len(bdf)))["idx"].reindex(aligned.index)
+            paired = periods.loc[(strategy_pos.diff() == 1) & (bench_pos.diff() == 1)]
+            analytics = compute_benchmark_analytics(paired.strategy, paired.benchmark, periods_per_year)
+            if (aligned.index[0] == df["ts"].iloc[0] and aligned.index[-1] == df["ts"].iloc[-1]
+                    and float(aligned.benchmark.iloc[0]) > 0):
+                bench_ret = float(aligned.benchmark.iloc[-1] / aligned.benchmark.iloc[0] - 1.0)
+                alpha = total_return - bench_ret  # legacy key means cumulative excess, NOT CAPM alpha
 
     stats = trade_stats(trades)
     return {
@@ -208,6 +230,12 @@ def compute_metrics(
         "exposure_pct": exposure_pct(equity_curve),
         "benchmark_return_pct": (bench_ret * 100) if bench_ret is not None else None,
         "alpha_pct": (alpha * 100) if alpha is not None else None,
+        "capm_alpha_annual_pct": None if analytics["alpha"] is None else analytics["alpha"]*100,
+        "beta": analytics["beta"],
+        "annual_excess_return_pct": None if analytics["excess_return"] is None else analytics["excess_return"]*100,
+        "tracking_error_pct": None if analytics["tracking_error"] is None else analytics["tracking_error"]*100,
+        "information_ratio": analytics["information_ratio"],
+        "benchmark_paired_observations": analytics["paired_observations"],
         "periods_per_year": periods_per_year,
         **stats,
     }

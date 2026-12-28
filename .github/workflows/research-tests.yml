@@ -1,0 +1,21 @@
+name: TrendLabs paper risk and leakage tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install worker dependencies
+        run: python -m pip install -r workers/requirements.txt
+      - name: Verify paper-only execution and leakage guards
+        working-directory: workers
+        run: python -m unittest discover -s trendlabs -p 'test_*.py'

@@ -43,6 +43,10 @@ def generate_purged_folds(
     `purge_gap` trading days before test_start.
     """
     step = step_days if step_days is not None else test_days
+    if min_train_days <= 0 or test_days <= 0 or purge_gap < PURGE_GAP_DAYS or step < test_days:
+        raise ValueError("Require positive train/test sizes, horizon purge, nonoverlapping test folds")
+    if dates != sorted(set(dates)):
+        raise ValueError("Dates must be sorted and unique")
     n = len(dates)
     folds: list[PurgedFold] = []
     if n < min_train_days + purge_gap + test_days:
@@ -81,6 +85,15 @@ def mask_dates(panel: pd.DataFrame, dates: tuple | list, date_col: str = "ts") -
     ts = pd.to_datetime(panel[date_col], utc=True)
     date_set = set(pd.to_datetime(list(dates), utc=True))
     return panel.loc[ts.isin(date_set)].copy()
+
+
+def training_rows(panel: pd.DataFrame, fold: PurgedFold) -> pd.DataFrame:
+    """Apply date purge and, when available, the actual per-asset label endpoint."""
+    rows = mask_dates(panel, fold.train_dates)
+    if "label_end_ts" in rows:
+        end = pd.to_datetime(rows["label_end_ts"], utc=True, errors="coerce")
+        rows = rows.loc[end.notna() & (end < pd.Timestamp(fold.test_start_date))]
+    return rows
 
 
 def purge_gap_ok(train_end, test_start, all_dates: list, *, min_gap: int = PURGE_GAP_DAYS) -> bool:

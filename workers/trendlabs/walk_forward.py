@@ -65,6 +65,8 @@ def generate_bar_folds(
     Trading/evaluation only uses [test_start, test_end].
     """
     step = step_bars if step_bars is not None else test_bars
+    if warm_up < 0 or calibrate_bars < 1 or test_bars < 2 or step < test_bars:
+        raise ValueError("Require positive fold sizes and disjoint OOS windows")
     n = len(timestamps)
     if n < warm_up + calibrate_bars + test_bars + 2:
         return []

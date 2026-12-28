@@ -113,6 +113,7 @@ def dataset_from_candles(
     meta = pd.DataFrame(
         {
             "ts": feat["ts"],
+            "label_end_ts": feat["ts"].shift(-horizon),
             "close": feat["close"].astype(float),
             "symbol": feat["symbol"] if "symbol" in feat.columns else None,
             "timeframe": feat["timeframe"] if "timeframe" in feat.columns else None,
