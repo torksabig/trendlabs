@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T20:51:22.938558+00:00",
+  "generated_at": "2026-12-29T03:44:24.233335+00:00",
   "timeframe": "1h",
   "data_source": "yfinance",
-  "last_collection": "2026-12-28T20:51:14.377591+00:00",
-  "last_simulation": "2026-12-28T20:51:19.363998+00:00",
+  "last_collection": "2026-12-29T03:44:13.400057+00:00",
+  "last_simulation": "2026-12-29T03:44:19.694532+00:00",
   "last_research": null,
-  "last_prediction": "2026-12-28T20:51:21.889514+00:00",
-  "next_prediction_at": "2026-12-28T21:15:00+00:00",
+  "last_prediction": "2026-12-29T03:44:22.890278+00:00",
+  "next_prediction_at": "2026-12-29T04:15:00+00:00",
   "updates": {
-    "snapshot": "2026-12-28T20:51:22.939433+00:00",
-    "collection": "2026-12-28T20:51:14.377591+00:00",
-    "simulation": "2026-12-28T20:51:19.363998+00:00",
+    "snapshot": "2026-12-29T03:44:24.234084+00:00",
+    "collection": "2026-12-29T03:44:13.400057+00:00",
+    "simulation": "2026-12-29T03:44:19.694532+00:00",
     "research": null,
-    "prediction": "2026-12-28T20:51:21.889514+00:00",
-    "next_prediction": "2026-12-28T21:15:00+00:00",
+    "prediction": "2026-12-29T03:44:22.890278+00:00",
+    "next_prediction": "2026-12-29T04:15:00+00:00",
     "schedule": "Hourly GitHub Actions at :15 UTC \u2014 collect \u2192 simulate \u2192 predict"
   },
   "predictions": {
@@ -25,24 +25,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 343.87420654296875,
-        "summary": "AAPL 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=59.4, ADX=45.9, ATR\u22480.41%. Paper research only \u2014 does not execute trades.",
+        "last_close": 343.7699890136719,
+        "summary": "AAPL 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=58.7, ADX=45.6, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:20.915049+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.625573+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 343.03986645278366,
-          "ema_50": 340.71660659203985,
-          "ema_200": 342.8407402360997,
-          "rsi_14": 59.37162642574054,
-          "adx_14": 45.87376126342798,
-          "atr_14": 1.42074094355584,
-          "bar_change_pct": -0.08594789587261786,
+          "ema_20": 343.029940973803,
+          "ema_50": 340.71251963010667,
+          "ema_200": 342.8397032457584,
+          "rsi_14": 58.70610017852541,
+          "adx_14": 45.587883955615986,
+          "atr_14": 1.4385980864129828,
+          "bar_change_pct": -0.11622872372827331,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2066,
+          "expected_move_pct": 0.2092,
           "score": 1.5
         }
       },
@@ -53,24 +53,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 480.7493896484375,
-        "summary": "AMD 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.69%). Trend=low_volatility, RSI=51.5, ADX=17.8, ATR\u22481.37%. Paper research only \u2014 does not execute trades.",
+        "last_close": 484.3999938964844,
+        "summary": "AMD 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.71%). Trend=sideways, RSI=54.7, ADX=18.3, ATR\u22481.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.203058+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.965862+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
-          "trend_label": "low_volatility",
-          "ema_20": 479.2623249037026,
-          "ema_50": 474.9475522253694,
-          "ema_200": 470.94980733077733,
-          "rsi_14": 51.542447591579744,
-          "adx_14": 17.750766731097798,
-          "atr_14": 6.592800692099351,
-          "bar_change_pct": 0.1613383061773055,
+          "trend_label": "sideways",
+          "ema_20": 479.61000149875474,
+          "ema_50": 475.0907131762732,
+          "ema_200": 470.9861317511559,
+          "rsi_14": 54.74346559290931,
+          "adx_14": 18.314216301467965,
+          "atr_14": 6.8949377944989045,
+          "bar_change_pct": 0.9219204618363896,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.6857,
+          "expected_move_pct": 0.7117,
           "score": 1.75
         }
       },
@@ -81,24 +81,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 212.85000610351562,
-        "summary": "CVX 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=79.1, ADX=49.5, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
+        "last_close": 213.22000122070312,
+        "summary": "CVX 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=81.0, ADX=49.6, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.540981+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.426872+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 209.9617254970464,
-          "ema_50": 206.48435155421853,
-          "ema_200": 208.06393333774682,
-          "rsi_14": 79.09117954322122,
-          "adx_14": 49.47858577262185,
-          "atr_14": 0.8900108900276175,
-          "bar_change_pct": -0.05165317753739185,
+          "ema_20": 209.99696312725473,
+          "ema_50": 206.49886116665724,
+          "ema_200": 208.06761488120142,
+          "rsi_14": 80.95427596934628,
+          "adx_14": 49.56818071998704,
+          "atr_14": 0.9046538779600951,
+          "bar_change_pct": 0.12208607186290354,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2091,
+          "expected_move_pct": 0.2121,
           "score": 1.25
         }
       },
@@ -108,26 +108,26 @@
         "timeframe": "1h",
         "horizon": "1h",
         "direction": "sideways",
-        "confidence": 0.762,
-        "last_close": 816.1600952148438,
-        "summary": "GS 1h: rule-based outlook is sideways over the next ~1h (heuristic score 0.76, half-ATR estimate +0.00%). Trend=sideways, RSI=52.9, ADX=18.4, ATR\u22480.47%. Paper research only \u2014 does not execute trades.",
+        "confidence": 0.887,
+        "last_close": 817.260009765625,
+        "summary": "GS 1h: rule-based outlook is sideways over the next ~1h (heuristic score 0.89, half-ATR estimate +0.00%). Trend=sideways, RSI=55.3, ADX=18.2, ATR\u22480.47%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.371011+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.201440+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
-          "ema_20": 815.6283331116954,
-          "ema_50": 812.3066522847422,
-          "ema_200": 826.3619095758071,
-          "rsi_14": 52.85696342181122,
-          "adx_14": 18.411733861369544,
-          "atr_14": 3.8387888603714964,
-          "bar_change_pct": -0.16817359193811443,
+          "ema_20": 815.7330868784366,
+          "ema_50": 812.3497861886943,
+          "ema_200": 826.3728539991979,
+          "rsi_14": 55.26659641326694,
+          "adx_14": 18.246902582547072,
+          "atr_14": 3.8780780623804247,
+          "bar_change_pct": -0.033633225236673336,
           "raw_direction": "sideways",
           "abstain": true,
           "expected_move_pct": 0.0,
-          "score": 0.25
+          "score": 0.75
         }
       },
       {
@@ -137,24 +137,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 259.2167053222656,
-        "summary": "JNJ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=61.7, ADX=34.8, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
+        "last_close": 259.1099853515625,
+        "summary": "JNJ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=61.0, ADX=34.7, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.626776+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.537159+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 257.7328724709314,
-          "ema_50": 256.95915122436855,
-          "ema_200": 262.487866315263,
-          "rsi_14": 61.71484211833193,
-          "adx_14": 34.844830311092686,
-          "atr_14": 1.1414948361295134,
-          "bar_change_pct": -0.21683480625073193,
+          "ema_20": 257.7227086641978,
+          "ema_50": 256.9549661274782,
+          "ema_200": 262.4868044250072,
+          "rsi_14": 60.99984757103911,
+          "adx_14": 34.698827956549344,
+          "atr_14": 1.1504321268661206,
+          "bar_change_pct": -0.25791570978626055,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2202,
+          "expected_move_pct": 0.222,
           "score": 1.5
         }
       },
@@ -165,25 +165,25 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 311.010009765625,
-        "summary": "JPM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.17%). Trend=trending_bullish, RSI=67.0, ADX=33.0, ATR\u22480.34%. Paper research only \u2014 does not execute trades.",
+        "last_close": 311.4750061035156,
+        "summary": "JPM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.17%). Trend=trending_bullish, RSI=71.9, ADX=32.9, ATR\u22480.34%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.288004+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.079348+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 309.76479864763974,
-          "ema_50": 306.9783265538815,
-          "ema_200": 313.4245547960327,
-          "rsi_14": 66.9709066851152,
-          "adx_14": 33.03086214363822,
-          "atr_14": 1.058860211877857,
-          "bar_change_pct": -0.1540917794465413,
+          "ema_20": 309.80908401315315,
+          "ema_50": 306.99656170438703,
+          "ema_200": 313.4291816252654,
+          "rsi_14": 71.87685051317517,
+          "adx_14": 32.90541199207784,
+          "atr_14": 1.0656438335296428,
+          "bar_change_pct": -0.00481046946263497,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.1702,
-          "score": 1.5
+          "expected_move_pct": 0.1711,
+          "score": 1.25
         }
       },
       {
@@ -193,24 +193,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 463.92999267578125,
-        "summary": "MSFT 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.26%). Trend=trending_bullish, RSI=62.6, ADX=44.7, ATR\u22480.51%. Paper research only \u2014 does not execute trades.",
+        "last_close": 463.6700134277344,
+        "summary": "MSFT 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.26%). Trend=trending_bullish, RSI=61.7, ADX=44.6, ATR\u22480.51%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.020430+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.745684+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 461.59862440679035,
-          "ema_50": 455.8635685986658,
-          "ema_200": 469.4452038303322,
-          "rsi_14": 62.614282851325235,
-          "adx_14": 44.700499496749366,
-          "atr_14": 2.3658508254872705,
-          "bar_change_pct": -0.09475255637376723,
+          "ema_20": 461.57386447840497,
+          "ema_50": 455.8533733340365,
+          "ema_200": 469.44261697214273,
+          "rsi_14": 61.67532061523109,
+          "adx_14": 44.5890309792374,
+          "atr_14": 2.377279658495083,
+          "bar_change_pct": -0.1507379238136375,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.255,
+          "expected_move_pct": 0.2564,
           "score": 1.5
         }
       },
@@ -221,24 +221,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 141.74000549316406,
-        "summary": "NVDA 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.58%). Trend=trending_bullish, RSI=61.6, ADX=25.1, ATR\u22481.17%. Paper research only \u2014 does not execute trades.",
+        "last_close": 141.8699951171875,
+        "summary": "NVDA 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.59%). Trend=trending_bullish, RSI=62.3, ADX=25.1, ATR\u22481.17%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.105099+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.854237+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 139.84666073815572,
-          "ema_50": 137.2869845436674,
-          "ema_200": 146.8823582719317,
-          "rsi_14": 61.647111826925936,
+          "ema_20": 139.85904070234844,
+          "ema_50": 137.29208217598202,
+          "ema_200": 146.88365170102648,
+          "rsi_14": 62.32635041398847,
           "adx_14": 25.06904745776969,
-          "atr_14": 1.6560667727578358,
-          "bar_change_pct": -0.1127472940111729,
+          "atr_14": 1.665424770107166,
+          "bar_change_pct": -0.02114078970204547,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.5842,
+          "expected_move_pct": 0.587,
           "score": 1.5
         }
       },
@@ -249,24 +249,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 677.6500244140625,
-        "summary": "QQQ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=58.4, ADX=29.2, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
+        "last_close": 678.7000122070312,
+        "summary": "QQQ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=60.5, ADX=29.5, ATR\u22480.45%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.882686+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.887883+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 675.5804563223431,
-          "ema_50": 668.706552493931,
-          "ema_200": 664.2498584311072,
-          "rsi_14": 58.38634184622743,
-          "adx_14": 29.16381598228296,
-          "atr_14": 2.984077218258301,
-          "bar_change_pct": -0.04940536217424851,
+          "ema_20": 675.6804551597687,
+          "ema_50": 668.7477284858121,
+          "ema_200": 664.2603060708382,
+          "rsi_14": 60.48233265431563,
+          "adx_14": 29.520798500124446,
+          "atr_14": 3.040504220211426,
+          "bar_change_pct": 0.1054635236646062,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2202,
+          "expected_move_pct": 0.224,
           "score": 3.0
         }
       },
@@ -277,24 +277,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 737.9600219726562,
-        "summary": "SPY 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.15%). Trend=trending_bullish, RSI=66.2, ADX=40.7, ATR\u22480.29%. Paper research only \u2014 does not execute trades.",
+        "last_close": 738.6500244140625,
+        "summary": "SPY 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.15%). Trend=trending_bullish, RSI=68.9, ADX=40.7, ATR\u22480.29%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.798392+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.767859+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 734.8013164269005,
-          "ema_50": 727.7016007571038,
-          "ema_200": 727.7532860565184,
-          "rsi_14": 66.23569167188283,
-          "adx_14": 40.68192668324477,
-          "atr_14": 2.157171407760211,
-          "bar_change_pct": -0.08123586274924044,
+          "ema_20": 734.8670309451297,
+          "ema_50": 727.7286596763746,
+          "ema_200": 727.7601517524528,
+          "rsi_14": 68.8511721797021,
+          "adx_14": 40.6586220127923,
+          "atr_14": 2.160741964400836,
+          "bar_change_pct": 0.01218951145016689,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.1462,
+          "expected_move_pct": 0.1463,
           "score": 1.5
         }
       },
@@ -305,24 +305,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 354.2300109863281,
-        "summary": "UNH 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.31%). Trend=trending_bullish, RSI=64.0, ADX=24.5, ATR\u22480.62%. Paper research only \u2014 does not execute trades.",
+        "last_close": 355.2799987792969,
+        "summary": "UNH 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.31%). Trend=trending_bullish, RSI=66.5, ADX=24.5, ATR\u22480.62%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.714617+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.658440+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 350.8891751229511,
-          "ema_50": 348.62979051302585,
-          "ema_200": 357.0896689099079,
-          "rsi_14": 64.02788702144423,
-          "adx_14": 24.492703053903227,
-          "atr_14": 2.1942307579156854,
-          "bar_change_pct": -0.0366786236051575,
+          "ema_20": 350.98917396037666,
+          "ema_50": 348.67096650490697,
+          "ema_200": 357.1001165496389,
+          "rsi_14": 66.45672302024323,
+          "adx_14": 24.524170929010705,
+          "atr_14": 2.21066011408198,
+          "bar_change_pct": 0.25962678230206926,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.3097,
+          "expected_move_pct": 0.3111,
           "score": 1.5
         }
       },
@@ -333,24 +333,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 161.00999450683594,
-        "summary": "XOM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=71.7, ADX=44.2, ATR\u22480.43%. Paper research only \u2014 does not execute trades.",
+        "last_close": 161.39999389648438,
+        "summary": "XOM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=75.5, ADX=44.2, ATR\u22480.43%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.455720+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.310626+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 159.6901068287369,
-          "ema_50": 157.46635025242855,
-          "ema_200": 159.677476543214,
-          "rsi_14": 71.65955900719435,
-          "adx_14": 44.1568556830316,
-          "atr_14": 0.6903901316622392,
-          "bar_change_pct": -0.12096853199574653,
+          "ema_20": 159.72724962775104,
+          "ema_50": 157.48164434614026,
+          "ema_200": 159.68135713415577,
+          "rsi_14": 75.51855819091696,
+          "adx_14": 44.232029666918805,
+          "atr_14": 0.7014614730405875,
+          "bar_change_pct": 0.12095906653941668,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2144,
+          "expected_move_pct": 0.2173,
           "score": 1.25
         }
       }
@@ -363,24 +363,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 677.6500244140625,
-        "summary": "QQQ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=58.4, ADX=29.2, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
+        "last_close": 678.7000122070312,
+        "summary": "QQQ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=60.5, ADX=29.5, ATR\u22480.45%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.882686+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.887883+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 675.5804563223431,
-          "ema_50": 668.706552493931,
-          "ema_200": 664.2498584311072,
-          "rsi_14": 58.38634184622743,
-          "adx_14": 29.16381598228296,
-          "atr_14": 2.984077218258301,
-          "bar_change_pct": -0.04940536217424851,
+          "ema_20": 675.6804551597687,
+          "ema_50": 668.7477284858121,
+          "ema_200": 664.2603060708382,
+          "rsi_14": 60.48233265431563,
+          "adx_14": 29.520798500124446,
+          "atr_14": 3.040504220211426,
+          "bar_change_pct": 0.1054635236646062,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2202,
+          "expected_move_pct": 0.224,
           "score": 3.0
         }
       },
@@ -391,24 +391,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 737.9600219726562,
-        "summary": "SPY 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.15%). Trend=trending_bullish, RSI=66.2, ADX=40.7, ATR\u22480.29%. Paper research only \u2014 does not execute trades.",
+        "last_close": 738.6500244140625,
+        "summary": "SPY 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.15%). Trend=trending_bullish, RSI=68.9, ADX=40.7, ATR\u22480.29%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.798392+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.767859+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 734.8013164269005,
-          "ema_50": 727.7016007571038,
-          "ema_200": 727.7532860565184,
-          "rsi_14": 66.23569167188283,
-          "adx_14": 40.68192668324477,
-          "atr_14": 2.157171407760211,
-          "bar_change_pct": -0.08123586274924044,
+          "ema_20": 734.8670309451297,
+          "ema_50": 727.7286596763746,
+          "ema_200": 727.7601517524528,
+          "rsi_14": 68.8511721797021,
+          "adx_14": 40.6586220127923,
+          "atr_14": 2.160741964400836,
+          "bar_change_pct": 0.01218951145016689,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.1462,
+          "expected_move_pct": 0.1463,
           "score": 1.5
         }
       },
@@ -419,24 +419,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 354.2300109863281,
-        "summary": "UNH 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.31%). Trend=trending_bullish, RSI=64.0, ADX=24.5, ATR\u22480.62%. Paper research only \u2014 does not execute trades.",
+        "last_close": 355.2799987792969,
+        "summary": "UNH 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.31%). Trend=trending_bullish, RSI=66.5, ADX=24.5, ATR\u22480.62%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.714617+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.658440+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 350.8891751229511,
-          "ema_50": 348.62979051302585,
-          "ema_200": 357.0896689099079,
-          "rsi_14": 64.02788702144423,
-          "adx_14": 24.492703053903227,
-          "atr_14": 2.1942307579156854,
-          "bar_change_pct": -0.0366786236051575,
+          "ema_20": 350.98917396037666,
+          "ema_50": 348.67096650490697,
+          "ema_200": 357.1001165496389,
+          "rsi_14": 66.45672302024323,
+          "adx_14": 24.524170929010705,
+          "atr_14": 2.21066011408198,
+          "bar_change_pct": 0.25962678230206926,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.3097,
+          "expected_move_pct": 0.3111,
           "score": 1.5
         }
       },
@@ -447,24 +447,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 259.2167053222656,
-        "summary": "JNJ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=61.7, ADX=34.8, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
+        "last_close": 259.1099853515625,
+        "summary": "JNJ 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=61.0, ADX=34.7, ATR\u22480.44%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.626776+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.537159+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 257.7328724709314,
-          "ema_50": 256.95915122436855,
-          "ema_200": 262.487866315263,
-          "rsi_14": 61.71484211833193,
-          "adx_14": 34.844830311092686,
-          "atr_14": 1.1414948361295134,
-          "bar_change_pct": -0.21683480625073193,
+          "ema_20": 257.7227086641978,
+          "ema_50": 256.9549661274782,
+          "ema_200": 262.4868044250072,
+          "rsi_14": 60.99984757103911,
+          "adx_14": 34.698827956549344,
+          "atr_14": 1.1504321268661206,
+          "bar_change_pct": -0.25791570978626055,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2202,
+          "expected_move_pct": 0.222,
           "score": 1.5
         }
       },
@@ -475,24 +475,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 212.85000610351562,
-        "summary": "CVX 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=79.1, ADX=49.5, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
+        "last_close": 213.22000122070312,
+        "summary": "CVX 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=81.0, ADX=49.6, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.540981+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.426872+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 209.9617254970464,
-          "ema_50": 206.48435155421853,
-          "ema_200": 208.06393333774682,
-          "rsi_14": 79.09117954322122,
-          "adx_14": 49.47858577262185,
-          "atr_14": 0.8900108900276175,
-          "bar_change_pct": -0.05165317753739185,
+          "ema_20": 209.99696312725473,
+          "ema_50": 206.49886116665724,
+          "ema_200": 208.06761488120142,
+          "rsi_14": 80.95427596934628,
+          "adx_14": 49.56818071998704,
+          "atr_14": 0.9046538779600951,
+          "bar_change_pct": 0.12208607186290354,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2091,
+          "expected_move_pct": 0.2121,
           "score": 1.25
         }
       },
@@ -503,24 +503,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 161.00999450683594,
-        "summary": "XOM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=71.7, ADX=44.2, ATR\u22480.43%. Paper research only \u2014 does not execute trades.",
+        "last_close": 161.39999389648438,
+        "summary": "XOM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.22%). Trend=trending_bullish, RSI=75.5, ADX=44.2, ATR\u22480.43%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.455720+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.310626+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 159.6901068287369,
-          "ema_50": 157.46635025242855,
-          "ema_200": 159.677476543214,
-          "rsi_14": 71.65955900719435,
-          "adx_14": 44.1568556830316,
-          "atr_14": 0.6903901316622392,
-          "bar_change_pct": -0.12096853199574653,
+          "ema_20": 159.72724962775104,
+          "ema_50": 157.48164434614026,
+          "ema_200": 159.68135713415577,
+          "rsi_14": 75.51855819091696,
+          "adx_14": 44.232029666918805,
+          "atr_14": 0.7014614730405875,
+          "bar_change_pct": 0.12095906653941668,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2144,
+          "expected_move_pct": 0.2173,
           "score": 1.25
         }
       },
@@ -530,26 +530,26 @@
         "timeframe": "1h",
         "horizon": "1h",
         "direction": "sideways",
-        "confidence": 0.762,
-        "last_close": 816.1600952148438,
-        "summary": "GS 1h: rule-based outlook is sideways over the next ~1h (heuristic score 0.76, half-ATR estimate +0.00%). Trend=sideways, RSI=52.9, ADX=18.4, ATR\u22480.47%. Paper research only \u2014 does not execute trades.",
+        "confidence": 0.887,
+        "last_close": 817.260009765625,
+        "summary": "GS 1h: rule-based outlook is sideways over the next ~1h (heuristic score 0.89, half-ATR estimate +0.00%). Trend=sideways, RSI=55.3, ADX=18.2, ATR\u22480.47%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.371011+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.201440+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "sideways",
-          "ema_20": 815.6283331116954,
-          "ema_50": 812.3066522847422,
-          "ema_200": 826.3619095758071,
-          "rsi_14": 52.85696342181122,
-          "adx_14": 18.411733861369544,
-          "atr_14": 3.8387888603714964,
-          "bar_change_pct": -0.16817359193811443,
+          "ema_20": 815.7330868784366,
+          "ema_50": 812.3497861886943,
+          "ema_200": 826.3728539991979,
+          "rsi_14": 55.26659641326694,
+          "adx_14": 18.246902582547072,
+          "atr_14": 3.8780780623804247,
+          "bar_change_pct": -0.033633225236673336,
           "raw_direction": "sideways",
           "abstain": true,
           "expected_move_pct": 0.0,
-          "score": 0.25
+          "score": 0.75
         }
       },
       {
@@ -559,25 +559,25 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 311.010009765625,
-        "summary": "JPM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.17%). Trend=trending_bullish, RSI=67.0, ADX=33.0, ATR\u22480.34%. Paper research only \u2014 does not execute trades.",
+        "last_close": 311.4750061035156,
+        "summary": "JPM 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.17%). Trend=trending_bullish, RSI=71.9, ADX=32.9, ATR\u22480.34%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.288004+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:22.079348+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 309.76479864763974,
-          "ema_50": 306.9783265538815,
-          "ema_200": 313.4245547960327,
-          "rsi_14": 66.9709066851152,
-          "adx_14": 33.03086214363822,
-          "atr_14": 1.058860211877857,
-          "bar_change_pct": -0.1540917794465413,
+          "ema_20": 309.80908401315315,
+          "ema_50": 306.99656170438703,
+          "ema_200": 313.4291816252654,
+          "rsi_14": 71.87685051317517,
+          "adx_14": 32.90541199207784,
+          "atr_14": 1.0656438335296428,
+          "bar_change_pct": -0.00481046946263497,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.1702,
-          "score": 1.5
+          "expected_move_pct": 0.1711,
+          "score": 1.25
         }
       },
       {
@@ -587,24 +587,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 480.7493896484375,
-        "summary": "AMD 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.69%). Trend=low_volatility, RSI=51.5, ADX=17.8, ATR\u22481.37%. Paper research only \u2014 does not execute trades.",
+        "last_close": 484.3999938964844,
+        "summary": "AMD 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.71%). Trend=sideways, RSI=54.7, ADX=18.3, ATR\u22481.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.203058+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.965862+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
-          "trend_label": "low_volatility",
-          "ema_20": 479.2623249037026,
-          "ema_50": 474.9475522253694,
-          "ema_200": 470.94980733077733,
-          "rsi_14": 51.542447591579744,
-          "adx_14": 17.750766731097798,
-          "atr_14": 6.592800692099351,
-          "bar_change_pct": 0.1613383061773055,
+          "trend_label": "sideways",
+          "ema_20": 479.61000149875474,
+          "ema_50": 475.0907131762732,
+          "ema_200": 470.9861317511559,
+          "rsi_14": 54.74346559290931,
+          "adx_14": 18.314216301467965,
+          "atr_14": 6.8949377944989045,
+          "bar_change_pct": 0.9219204618363896,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.6857,
+          "expected_move_pct": 0.7117,
           "score": 1.75
         }
       },
@@ -615,24 +615,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 141.74000549316406,
-        "summary": "NVDA 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.58%). Trend=trending_bullish, RSI=61.6, ADX=25.1, ATR\u22481.17%. Paper research only \u2014 does not execute trades.",
+        "last_close": 141.8699951171875,
+        "summary": "NVDA 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.59%). Trend=trending_bullish, RSI=62.3, ADX=25.1, ATR\u22481.17%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.105099+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.854237+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 139.84666073815572,
-          "ema_50": 137.2869845436674,
-          "ema_200": 146.8823582719317,
-          "rsi_14": 61.647111826925936,
+          "ema_20": 139.85904070234844,
+          "ema_50": 137.29208217598202,
+          "ema_200": 146.88365170102648,
+          "rsi_14": 62.32635041398847,
           "adx_14": 25.06904745776969,
-          "atr_14": 1.6560667727578358,
-          "bar_change_pct": -0.1127472940111729,
+          "atr_14": 1.665424770107166,
+          "bar_change_pct": -0.02114078970204547,
           "raw_direction": "up",
           "abstain": false,
-          "expected_move_pct": 0.5842,
+          "expected_move_pct": 0.587,
           "score": 1.5
         }
       },
@@ -643,24 +643,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 463.92999267578125,
-        "summary": "MSFT 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.26%). Trend=trending_bullish, RSI=62.6, ADX=44.7, ATR\u22480.51%. Paper research only \u2014 does not execute trades.",
+        "last_close": 463.6700134277344,
+        "summary": "MSFT 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.26%). Trend=trending_bullish, RSI=61.7, ADX=44.6, ATR\u22480.51%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:21.020430+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.745684+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 461.59862440679035,
-          "ema_50": 455.8635685986658,
-          "ema_200": 469.4452038303322,
-          "rsi_14": 62.614282851325235,
-          "adx_14": 44.700499496749366,
-          "atr_14": 2.3658508254872705,
-          "bar_change_pct": -0.09475255637376723,
+          "ema_20": 461.57386447840497,
+          "ema_50": 455.8533733340365,
+          "ema_200": 469.44261697214273,
+          "rsi_14": 61.67532061523109,
+          "adx_14": 44.5890309792374,
+          "atr_14": 2.377279658495083,
+          "bar_change_pct": -0.1507379238136375,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.255,
+          "expected_move_pct": 0.2564,
           "score": 1.5
         }
       },
@@ -671,24 +671,24 @@
         "horizon": "1h",
         "direction": "up",
         "confidence": 0.92,
-        "last_close": 343.87420654296875,
-        "summary": "AAPL 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=59.4, ADX=45.9, ATR\u22480.41%. Paper research only \u2014 does not execute trades.",
+        "last_close": 343.7699890136719,
+        "summary": "AAPL 1h: rule-based outlook is up over the next ~1h (heuristic score 0.92, half-ATR estimate +0.21%). Trend=trending_bullish, RSI=58.7, ADX=45.6, ATR\u22480.42%. Paper research only \u2014 does not execute trades.",
         "model": "indicator_score_v2",
         "source": "hourly_predict",
-        "created_at": "2026-12-28T20:51:20.915049+00:00",
-        "next_update_at": "2026-12-28T21:15:00+00:00",
+        "created_at": "2026-12-29T03:44:21.625573+00:00",
+        "next_update_at": "2026-12-29T04:15:00+00:00",
         "drivers": {
           "trend_label": "trending_bullish",
-          "ema_20": 343.03986645278366,
-          "ema_50": 340.71660659203985,
-          "ema_200": 342.8407402360997,
-          "rsi_14": 59.37162642574054,
-          "adx_14": 45.87376126342798,
-          "atr_14": 1.42074094355584,
-          "bar_change_pct": -0.08594789587261786,
+          "ema_20": 343.029940973803,
+          "ema_50": 340.71251963010667,
+          "ema_200": 342.8397032457584,
+          "rsi_14": 58.70610017852541,
+          "adx_14": 45.587883955615986,
+          "atr_14": 1.4385980864129828,
+          "bar_change_pct": -0.11622872372827331,
           "raw_direction": "up",
           "abstain": true,
-          "expected_move_pct": 0.2066,
+          "expected_move_pct": 0.2092,
           "score": 1.5
         }
       }
@@ -701,8 +701,8 @@
   "totals": {
     "agents": 4,
     "instruments": 12,
-    "total_equity": 38649.887077023624,
-    "avg_return_pct": -3.37528230744093
+    "total_equity": 38710.551725340265,
+    "avg_return_pct": -3.2236206866493475
   },
   "instruments": [
     {
@@ -772,15 +772,15 @@
       "name": "Apple Inc.",
       "sector": "Technology",
       "timeframe": "1h",
-      "last_close": 343.87420654296875,
+      "last_close": 343.7699890136719,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 343.03986645278366,
-      "ema_50": 340.71660659203985,
-      "ema_200": 342.8407402360997,
-      "rsi_14": 59.37162642574054,
-      "adx_14": 45.87376126342798,
-      "atr_14": 1.42074094355584,
+      "ema_20": 343.029940973803,
+      "ema_50": 340.71251963010667,
+      "ema_200": 342.8397032457584,
+      "rsi_14": 58.70610017852541,
+      "adx_14": 45.587883955615986,
+      "atr_14": 1.4385980864129828,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -2174,7 +2174,7 @@
           "high": 347.989990234375,
           "low": 342.7099914550781,
           "close": 343.8832092285156,
-          "volume": 4951328.0
+          "volume": 4951270.0
         },
         {
           "time": 1798471800,
@@ -2182,7 +2182,7 @@
           "high": 344.0799865722656,
           "low": 343.3606872558594,
           "close": 343.82000732421875,
-          "volume": 1916943.0
+          "volume": 1916734.0
         },
         {
           "time": 1798475400,
@@ -2190,7 +2190,7 @@
           "high": 344.7200012207031,
           "low": 343.6050109863281,
           "close": 344.5799865722656,
-          "volume": 1896355.0
+          "volume": 1896172.0
         },
         {
           "time": 1798479000,
@@ -2198,7 +2198,7 @@
           "high": 344.889892578125,
           "low": 343.94500732421875,
           "close": 344.3500061035156,
-          "volume": 1479795.0
+          "volume": 1479646.0
         },
         {
           "time": 1798482600,
@@ -2214,15 +2214,15 @@
           "high": 344.7300109863281,
           "low": 344.1600036621094,
           "close": 344.1700134277344,
-          "volume": 1594795.0
+          "volume": 1594794.0
         },
         {
           "time": 1798489800,
           "open": 344.1600036621094,
-          "high": 344.3900146484375,
-          "low": 343.79998779296875,
-          "close": 343.87420654296875,
-          "volume": 1013189.0
+          "high": 344.4200134277344,
+          "low": 343.5799865722656,
+          "close": 343.7699890136719,
+          "volume": 2424646.0
         }
       ]
     },
@@ -2231,15 +2231,15 @@
       "name": "Microsoft Corp.",
       "sector": "Technology",
       "timeframe": "1h",
-      "last_close": 463.92999267578125,
+      "last_close": 463.6700134277344,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 461.59862440679035,
-      "ema_50": 455.8635685986658,
-      "ema_200": 469.4452038303322,
-      "rsi_14": 62.614282851325235,
-      "adx_14": 44.700499496749366,
-      "atr_14": 2.3658508254872705,
+      "ema_20": 461.57386447840497,
+      "ema_50": 455.8533733340365,
+      "ema_200": 469.44261697214273,
+      "rsi_14": 61.67532061523109,
+      "adx_14": 44.5890309792374,
+      "atr_14": 2.377279658495083,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -3633,7 +3633,7 @@
           "high": 467.0799865722656,
           "low": 461.6199951171875,
           "close": 465.0,
-          "volume": 2358993.0
+          "volume": 2358908.0
         },
         {
           "time": 1798471800,
@@ -3641,7 +3641,7 @@
           "high": 465.05999755859375,
           "low": 463.010009765625,
           "close": 464.19000244140625,
-          "volume": 830352.0
+          "volume": 830340.0
         },
         {
           "time": 1798475400,
@@ -3649,7 +3649,7 @@
           "high": 466.0899963378906,
           "low": 464.0799865722656,
           "close": 465.0450134277344,
-          "volume": 1004181.0
+          "volume": 1004180.0
         },
         {
           "time": 1798479000,
@@ -3657,7 +3657,7 @@
           "high": 465.45001220703125,
           "low": 464.17999267578125,
           "close": 465.45001220703125,
-          "volume": 5716271.0
+          "volume": 784976.0
         },
         {
           "time": 1798482600,
@@ -3673,15 +3673,15 @@
           "high": 465.1499938964844,
           "low": 464.3301086425781,
           "close": 464.3699951171875,
-          "volume": 944580.0
+          "volume": 944579.0
         },
         {
           "time": 1798489800,
           "open": 464.3048095703125,
           "high": 464.5400085449219,
-          "low": 463.6600036621094,
-          "close": 463.92999267578125,
-          "volume": 481753.0
+          "low": 463.5,
+          "close": 463.6700134277344,
+          "volume": 1158810.0
         }
       ]
     },
@@ -3690,15 +3690,15 @@
       "name": "NVIDIA Corp.",
       "sector": "Semiconductors",
       "timeframe": "1h",
-      "last_close": 141.74000549316406,
+      "last_close": 141.8699951171875,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 139.84666073815572,
-      "ema_50": 137.2869845436674,
-      "ema_200": 146.8823582719317,
-      "rsi_14": 61.647111826925936,
+      "ema_20": 139.85904070234844,
+      "ema_50": 137.29208217598202,
+      "ema_200": 146.88365170102648,
+      "rsi_14": 62.32635041398847,
       "adx_14": 25.06904745776969,
-      "atr_14": 1.6560667727578358,
+      "atr_14": 1.665424770107166,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -5092,7 +5092,7 @@
           "high": 140.3000030517578,
           "low": 137.8303985595703,
           "close": 139.8249969482422,
-          "volume": 56893672.0
+          "volume": 42911522.0
         },
         {
           "time": 1798471800,
@@ -5100,7 +5100,7 @@
           "high": 140.11000061035156,
           "low": 139.36000061035156,
           "close": 140.01499938964844,
-          "volume": 113792120.0
+          "volume": 14205925.0
         },
         {
           "time": 1798475400,
@@ -5108,7 +5108,7 @@
           "high": 140.92999267578125,
           "low": 139.94500732421875,
           "close": 140.13999938964844,
-          "volume": 78790868.0
+          "volume": 13996158.0
         },
         {
           "time": 1798479000,
@@ -5116,7 +5116,7 @@
           "high": 140.42999267578125,
           "low": 139.75999450683594,
           "close": 140.38999938964844,
-          "volume": 10345281.0
+          "volume": 10344897.0
         },
         {
           "time": 1798482600,
@@ -5124,7 +5124,7 @@
           "high": 141.1300048828125,
           "low": 140.33999633789062,
           "close": 140.98800659179688,
-          "volume": 11456173.0
+          "volume": 11456172.0
         },
         {
           "time": 1798486200,
@@ -5132,15 +5132,15 @@
           "high": 142.2899932861328,
           "low": 140.9149932861328,
           "close": 141.89999389648438,
-          "volume": 18789792.0
+          "volume": 18789789.0
         },
         {
           "time": 1798489800,
           "open": 141.89010620117188,
-          "high": 142.22999572753906,
-          "low": 141.5709991455078,
-          "close": 141.74000549316406,
-          "volume": 7600020.0
+          "high": 142.24000549316406,
+          "low": 141.4499969482422,
+          "close": 141.8699951171875,
+          "volume": 15064291.0
         }
       ]
     },
@@ -5149,15 +5149,15 @@
       "name": "Advanced Micro Devices",
       "sector": "Semiconductors",
       "timeframe": "1h",
-      "last_close": 480.7493896484375,
-      "trend_label": "low_volatility",
-      "market_regime": "low_volatility",
-      "ema_20": 479.2623249037026,
-      "ema_50": 474.9475522253694,
-      "ema_200": 470.94980733077733,
-      "rsi_14": 51.542447591579744,
-      "adx_14": 17.750766731097798,
-      "atr_14": 6.592800692099351,
+      "last_close": 484.3999938964844,
+      "trend_label": "sideways",
+      "market_regime": "sideways",
+      "ema_20": 479.61000149875474,
+      "ema_50": 475.0907131762732,
+      "ema_200": 470.9861317511559,
+      "rsi_14": 54.74346559290931,
+      "adx_14": 18.314216301467965,
+      "atr_14": 6.8949377944989045,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -6551,7 +6551,7 @@
           "high": 476.07000732421875,
           "low": 467.7900085449219,
           "close": 474.5050048828125,
-          "volume": 3687676.0
+          "volume": 3687653.0
         },
         {
           "time": 1798471800,
@@ -6559,7 +6559,7 @@
           "high": 475.1300048828125,
           "low": 469.2200012207031,
           "close": 470.2803955078125,
-          "volume": 1694111.0
+          "volume": 1694105.0
         },
         {
           "time": 1798475400,
@@ -6567,7 +6567,7 @@
           "high": 472.2099914550781,
           "low": 469.7850036621094,
           "close": 470.75,
-          "volume": 1162220.0
+          "volume": 1162149.0
         },
         {
           "time": 1798479000,
@@ -6575,7 +6575,7 @@
           "high": 472.29998779296875,
           "low": 469.5,
           "close": 472.2568054199219,
-          "volume": 988395.0
+          "volume": 988365.0
         },
         {
           "time": 1798482600,
@@ -6596,10 +6596,10 @@
         {
           "time": 1798489800,
           "open": 479.9700012207031,
-          "high": 482.29998779296875,
+          "high": 486.5299072265625,
           "low": 479.1000061035156,
-          "close": 480.7493896484375,
-          "volume": 857220.0
+          "close": 484.3999938964844,
+          "volume": 2305782.0
         }
       ]
     },
@@ -6608,15 +6608,15 @@
       "name": "JPMorgan Chase",
       "sector": "Financial services",
       "timeframe": "1h",
-      "last_close": 311.010009765625,
+      "last_close": 311.4750061035156,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 309.76479864763974,
-      "ema_50": 306.9783265538815,
-      "ema_200": 313.4245547960327,
-      "rsi_14": 66.9709066851152,
-      "adx_14": 33.03086214363822,
-      "atr_14": 1.058860211877857,
+      "ema_20": 309.80908401315315,
+      "ema_50": 306.99656170438703,
+      "ema_200": 313.4291816252654,
+      "rsi_14": 71.87685051317517,
+      "adx_14": 32.90541199207784,
+      "atr_14": 1.0656438335296428,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -8010,7 +8010,7 @@
           "high": 311.82000732421875,
           "low": 309.75,
           "close": 311.4100036621094,
-          "volume": 521616.0
+          "volume": 521532.0
         },
         {
           "time": 1798471800,
@@ -8018,7 +8018,7 @@
           "high": 311.4800109863281,
           "low": 310.7099914550781,
           "close": 311.17999267578125,
-          "volume": 436711.0
+          "volume": 436653.0
         },
         {
           "time": 1798475400,
@@ -8034,7 +8034,7 @@
           "high": 311.5199890136719,
           "low": 311.1000061035156,
           "close": 311.489990234375,
-          "volume": 273256.0
+          "volume": 273187.0
         },
         {
           "time": 1798482600,
@@ -8042,7 +8042,7 @@
           "high": 311.6199951171875,
           "low": 311.15869140625,
           "close": 311.45660400390625,
-          "volume": 260023.0
+          "volume": 259884.0
         },
         {
           "time": 1798486200,
@@ -8050,15 +8050,15 @@
           "high": 311.7099914550781,
           "low": 311.19000244140625,
           "close": 311.489990234375,
-          "volume": 444109.0
+          "volume": 443842.0
         },
         {
           "time": 1798489800,
           "open": 311.489990234375,
           "high": 311.68719482421875,
-          "low": 310.9849853515625,
-          "close": 311.010009765625,
-          "volume": 168269.0
+          "low": 310.8900146484375,
+          "close": 311.4750061035156,
+          "volume": 453513.0
         }
       ]
     },
@@ -8067,15 +8067,15 @@
       "name": "Goldman Sachs",
       "sector": "Financial services",
       "timeframe": "1h",
-      "last_close": 816.1600952148438,
+      "last_close": 817.260009765625,
       "trend_label": "sideways",
       "market_regime": "sideways",
-      "ema_20": 815.6283331116954,
-      "ema_50": 812.3066522847422,
-      "ema_200": 826.3619095758071,
-      "rsi_14": 52.85696342181122,
-      "adx_14": 18.411733861369544,
-      "atr_14": 3.8387888603714964,
+      "ema_20": 815.7330868784366,
+      "ema_50": 812.3497861886943,
+      "ema_200": 826.3728539991979,
+      "rsi_14": 55.26659641326694,
+      "adx_14": 18.246902582547072,
+      "atr_14": 3.8780780623804247,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -9477,7 +9477,7 @@
           "high": 817.0800170898438,
           "low": 814.1599731445312,
           "close": 815.9912719726562,
-          "volume": 90955.0
+          "volume": 90916.0
         },
         {
           "time": 1798475400,
@@ -9485,7 +9485,7 @@
           "high": 817.3099975585938,
           "low": 814.9099731445312,
           "close": 816.2849731445312,
-          "volume": 70186.0
+          "volume": 70146.0
         },
         {
           "time": 1798479000,
@@ -9493,7 +9493,7 @@
           "high": 817.24365234375,
           "low": 815.0850219726562,
           "close": 817.114990234375,
-          "volume": 85445.0
+          "volume": 85435.0
         },
         {
           "time": 1798482600,
@@ -9509,15 +9509,15 @@
           "high": 818.2954711914062,
           "low": 816.4000244140625,
           "close": 817.5349731445312,
-          "volume": 85638.0
+          "volume": 85574.0
         },
         {
           "time": 1798489800,
           "open": 817.4199829101562,
           "high": 817.9199829101562,
-          "low": 816.1500244140625,
-          "close": 816.1600952148438,
-          "volume": 51409.0
+          "low": 815.5999755859375,
+          "close": 817.260009765625,
+          "volume": 129306.0
         }
       ]
     },
@@ -9526,15 +9526,15 @@
       "name": "Exxon Mobil",
       "sector": "Energy",
       "timeframe": "1h",
-      "last_close": 161.00999450683594,
+      "last_close": 161.39999389648438,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 159.6901068287369,
-      "ema_50": 157.46635025242855,
-      "ema_200": 159.677476543214,
-      "rsi_14": 71.65955900719435,
-      "adx_14": 44.1568556830316,
-      "atr_14": 0.6903901316622392,
+      "ema_20": 159.72724962775104,
+      "ema_50": 157.48164434614026,
+      "ema_200": 159.68135713415577,
+      "rsi_14": 75.51855819091696,
+      "adx_14": 44.232029666918805,
+      "atr_14": 0.7014614730405875,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -10928,7 +10928,7 @@
           "high": 161.55999755859375,
           "low": 160.47000122070312,
           "close": 160.58999633789062,
-          "volume": 1241917.0
+          "volume": 1241793.0
         },
         {
           "time": 1798471800,
@@ -10936,7 +10936,7 @@
           "high": 161.4949951171875,
           "low": 160.39999389648438,
           "close": 161.11500549316406,
-          "volume": 1047112.0
+          "volume": 1047096.0
         },
         {
           "time": 1798475400,
@@ -10944,7 +10944,7 @@
           "high": 161.24000549316406,
           "low": 160.94000244140625,
           "close": 161.0800018310547,
-          "volume": 559977.0
+          "volume": 559976.0
         },
         {
           "time": 1798479000,
@@ -10952,7 +10952,7 @@
           "high": 161.27999877929688,
           "low": 160.88999938964844,
           "close": 161.1199951171875,
-          "volume": 562784.0
+          "volume": 562661.0
         },
         {
           "time": 1798482600,
@@ -10960,7 +10960,7 @@
           "high": 161.27000427246094,
           "low": 160.92999267578125,
           "close": 161.10000610351562,
-          "volume": 4301557.0
+          "volume": 562636.0
         },
         {
           "time": 1798486200,
@@ -10968,15 +10968,15 @@
           "high": 161.32000732421875,
           "low": 161.02000427246094,
           "close": 161.2050018310547,
-          "volume": 752904.0
+          "volume": 752675.0
         },
         {
           "time": 1798489800,
           "open": 161.21499633789062,
-          "high": 161.3699951171875,
-          "low": 161.00999450683594,
-          "close": 161.00999450683594,
-          "volume": 556235.0
+          "high": 161.4600067138672,
+          "low": 160.94500732421875,
+          "close": 161.39999389648438,
+          "volume": 1974805.0
         }
       ]
     },
@@ -10985,15 +10985,15 @@
       "name": "Chevron",
       "sector": "Energy",
       "timeframe": "1h",
-      "last_close": 212.85000610351562,
+      "last_close": 213.22000122070312,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 209.9617254970464,
-      "ema_50": 206.48435155421853,
-      "ema_200": 208.06393333774682,
-      "rsi_14": 79.09117954322122,
-      "adx_14": 49.47858577262185,
-      "atr_14": 0.8900108900276175,
+      "ema_20": 209.99696312725473,
+      "ema_50": 206.49886116665724,
+      "ema_200": 208.06761488120142,
+      "rsi_14": 80.95427596934628,
+      "adx_14": 49.56818071998704,
+      "atr_14": 0.9046538779600951,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -12387,7 +12387,7 @@
           "high": 211.93499755859375,
           "low": 210.34339904785156,
           "close": 211.3800048828125,
-          "volume": 716417.0
+          "volume": 716399.0
         },
         {
           "time": 1798471800,
@@ -12395,7 +12395,7 @@
           "high": 212.1999969482422,
           "low": 211.19000244140625,
           "close": 211.8699951171875,
-          "volume": 458499.0
+          "volume": 458417.0
         },
         {
           "time": 1798475400,
@@ -12403,7 +12403,7 @@
           "high": 212.2899932861328,
           "low": 211.82000732421875,
           "close": 212.2899932861328,
-          "volume": 1561566.0
+          "volume": 362810.0
         },
         {
           "time": 1798479000,
@@ -12411,7 +12411,7 @@
           "high": 212.66990661621094,
           "low": 212.1300048828125,
           "close": 212.5800018310547,
-          "volume": 391922.0
+          "volume": 391566.0
         },
         {
           "time": 1798482600,
@@ -12419,7 +12419,7 @@
           "high": 212.7899932861328,
           "low": 212.26499938964844,
           "close": 212.6300048828125,
-          "volume": 358054.0
+          "volume": 357935.0
         },
         {
           "time": 1798486200,
@@ -12427,15 +12427,15 @@
           "high": 213.07000732421875,
           "low": 212.625,
           "close": 212.9600067138672,
-          "volume": 2852069.0
+          "volume": 499275.0
         },
         {
           "time": 1798489800,
           "open": 212.97000122070312,
-          "high": 213.1750030517578,
+          "high": 213.3800048828125,
           "low": 212.75,
-          "close": 212.85000610351562,
-          "volume": 406841.0
+          "close": 213.22000122070312,
+          "volume": 977136.0
         }
       ]
     },
@@ -12444,15 +12444,15 @@
       "name": "Johnson & Johnson",
       "sector": "Healthcare",
       "timeframe": "1h",
-      "last_close": 259.2167053222656,
+      "last_close": 259.1099853515625,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 257.7328724709314,
-      "ema_50": 256.95915122436855,
-      "ema_200": 262.487866315263,
-      "rsi_14": 61.71484211833193,
-      "adx_14": 34.844830311092686,
-      "atr_14": 1.1414948361295134,
+      "ema_20": 257.7227086641978,
+      "ema_50": 256.9549661274782,
+      "ema_200": 262.4868044250072,
+      "rsi_14": 60.99984757103911,
+      "adx_14": 34.698827956549344,
+      "atr_14": 1.1504321268661206,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -13846,7 +13846,7 @@
           "high": 259.1600036621094,
           "low": 257.7099914550781,
           "close": 258.8399963378906,
-          "volume": 400071.0
+          "volume": 400006.0
         },
         {
           "time": 1798471800,
@@ -13854,7 +13854,7 @@
           "high": 259.70001220703125,
           "low": 258.6099853515625,
           "close": 259.5050048828125,
-          "volume": 351468.0
+          "volume": 351433.0
         },
         {
           "time": 1798475400,
@@ -13891,10 +13891,10 @@
         {
           "time": 1798489800,
           "open": 259.739990234375,
-          "high": 260.0599060058594,
-          "low": 259.1050109863281,
-          "close": 259.2167053222656,
-          "volume": 227495.0
+          "high": 260.07000732421875,
+          "low": 258.989990234375,
+          "close": 259.1099853515625,
+          "volume": 554470.0
         }
       ]
     },
@@ -13903,15 +13903,15 @@
       "name": "UnitedHealth Group",
       "sector": "Healthcare",
       "timeframe": "1h",
-      "last_close": 354.2300109863281,
+      "last_close": 355.2799987792969,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 350.8891751229511,
-      "ema_50": 348.62979051302585,
-      "ema_200": 357.0896689099079,
-      "rsi_14": 64.02788702144423,
-      "adx_14": 24.492703053903227,
-      "atr_14": 2.1942307579156854,
+      "ema_20": 350.98917396037666,
+      "ema_50": 348.67096650490697,
+      "ema_200": 357.1001165496389,
+      "rsi_14": 66.45672302024323,
+      "adx_14": 24.524170929010705,
+      "atr_14": 2.21066011408198,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -15305,7 +15305,7 @@
           "high": 352.6449890136719,
           "low": 349.7550048828125,
           "close": 352.5,
-          "volume": 377958.0
+          "volume": 377941.0
         },
         {
           "time": 1798471800,
@@ -15313,7 +15313,7 @@
           "high": 353.6499938964844,
           "low": 351.760009765625,
           "close": 352.8500061035156,
-          "volume": 380997.0
+          "volume": 380957.0
         },
         {
           "time": 1798475400,
@@ -15329,7 +15329,7 @@
           "high": 355.3900146484375,
           "low": 354.3399963378906,
           "close": 354.55999755859375,
-          "volume": 422367.0
+          "volume": 422342.0
         },
         {
           "time": 1798482600,
@@ -15345,15 +15345,15 @@
           "high": 354.489990234375,
           "low": 353.41009521484375,
           "close": 354.3599853515625,
-          "volume": 2610676.0
+          "volume": 347614.0
         },
         {
           "time": 1798489800,
           "open": 354.3500061035156,
-          "high": 355.2900085449219,
-          "low": 354.05999755859375,
-          "close": 354.2300109863281,
-          "volume": 211260.0
+          "high": 355.3900146484375,
+          "low": 353.92999267578125,
+          "close": 355.2799987792969,
+          "volume": 511218.0
         }
       ]
     },
@@ -15362,15 +15362,15 @@
       "name": "SPDR S&P 500 ETF",
       "sector": "Market benchmarks",
       "timeframe": "1h",
-      "last_close": 737.9600219726562,
+      "last_close": 738.6500244140625,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 734.8013164269005,
-      "ema_50": 727.7016007571038,
-      "ema_200": 727.7532860565184,
-      "rsi_14": 66.23569167188283,
-      "adx_14": 40.68192668324477,
-      "atr_14": 2.157171407760211,
+      "ema_20": 734.8670309451297,
+      "ema_50": 727.7286596763746,
+      "ema_200": 727.7601517524528,
+      "rsi_14": 68.8511721797021,
+      "adx_14": 40.6586220127923,
+      "atr_14": 2.160741964400836,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -16764,7 +16764,7 @@
           "high": 737.6900024414062,
           "low": 734.780029296875,
           "close": 737.2999877929688,
-          "volume": 11994480.0
+          "volume": 6443559.0
         },
         {
           "time": 1798471800,
@@ -16772,7 +16772,7 @@
           "high": 737.4000244140625,
           "low": 735.5800170898438,
           "close": 736.22998046875,
-          "volume": 18672622.0
+          "volume": 2947192.0
         },
         {
           "time": 1798475400,
@@ -16780,7 +16780,7 @@
           "high": 737.6599731445312,
           "low": 736.155029296875,
           "close": 737.3800048828125,
-          "volume": 3534681.0
+          "volume": 3534583.0
         },
         {
           "time": 1798479000,
@@ -16788,7 +16788,7 @@
           "high": 737.9400024414062,
           "low": 736.989990234375,
           "close": 737.9000244140625,
-          "volume": 2495234.0
+          "volume": 2495128.0
         },
         {
           "time": 1798482600,
@@ -16796,7 +16796,7 @@
           "high": 738.8309936523438,
           "low": 737.5700073242188,
           "close": 738.7100219726562,
-          "volume": 19327474.0
+          "volume": 3577160.0
         },
         {
           "time": 1798486200,
@@ -16804,15 +16804,15 @@
           "high": 739.1199951171875,
           "low": 738.2800903320312,
           "close": 738.5599975585938,
-          "volume": 3440839.0
+          "volume": 3440819.0
         },
         {
           "time": 1798489800,
           "open": 738.5599975585938,
-          "high": 739.0399780273438,
-          "low": 737.6199951171875,
-          "close": 737.9600219726562,
-          "volume": 2188755.0
+          "high": 739.0499877929688,
+          "low": 737.5800170898438,
+          "close": 738.6500244140625,
+          "volume": 6606937.0
         }
       ]
     },
@@ -16821,15 +16821,15 @@
       "name": "Invesco QQQ Trust",
       "sector": "Market benchmarks",
       "timeframe": "1h",
-      "last_close": 677.6500244140625,
+      "last_close": 678.7000122070312,
       "trend_label": "trending_bullish",
       "market_regime": "trending_bullish",
-      "ema_20": 675.5804563223431,
-      "ema_50": 668.706552493931,
-      "ema_200": 664.2498584311072,
-      "rsi_14": 58.38634184622743,
-      "adx_14": 29.16381598228296,
-      "atr_14": 2.984077218258301,
+      "ema_20": 675.6804551597687,
+      "ema_50": 668.7477284858121,
+      "ema_200": 664.2603060708382,
+      "rsi_14": 60.48233265431563,
+      "adx_14": 29.520798500124446,
+      "atr_14": 3.040504220211426,
       "source": "yfinance",
       "as_of": "2026-12-28T20:30:00+00:00",
       "candles": [
@@ -18223,7 +18223,7 @@
           "high": 677.2999877929688,
           "low": 672.1900024414062,
           "close": 676.3099975585938,
-          "volume": 43209434.0
+          "volume": 10182840.0
         },
         {
           "time": 1798471800,
@@ -18231,7 +18231,7 @@
           "high": 676.5,
           "low": 674.0,
           "close": 674.6599731445312,
-          "volume": 61078635.0
+          "volume": 2503589.0
         },
         {
           "time": 1798475400,
@@ -18239,7 +18239,7 @@
           "high": 676.5,
           "low": 674.5180053710938,
           "close": 675.7249755859375,
-          "volume": 15092740.0
+          "volume": 2142061.0
         },
         {
           "time": 1798479000,
@@ -18247,7 +18247,7 @@
           "high": 676.6799926757812,
           "low": 675.25,
           "close": 676.6500244140625,
-          "volume": 48208484.0
+          "volume": 1310738.0
         },
         {
           "time": 1798482600,
@@ -18255,7 +18255,7 @@
           "high": 678.2899780273438,
           "low": 676.5150146484375,
           "close": 678.0200805664062,
-          "volume": 52241300.0
+          "volume": 2239199.0
         },
         {
           "time": 1798486200,
@@ -18263,15 +18263,15 @@
           "high": 678.5700073242188,
           "low": 677.4199829101562,
           "close": 677.9849853515625,
-          "volume": 2001625.0
+          "volume": 2001278.0
         },
         {
           "time": 1798489800,
           "open": 677.97998046875,
-          "high": 678.5900268554688,
+          "high": 679.3800048828125,
           "low": 677.0499877929688,
-          "close": 677.6500244140625,
-          "volume": 2062474.0
+          "close": 678.7000122070312,
+          "volume": 4073070.0
         }
       ]
     }
@@ -18282,26 +18282,60 @@
       "name": "Agent B \u2014 Breakout",
       "strategy": "breakout",
       "description": "Rule benchmark: enter above 20-bar highs; exit below 10-bar lows.",
-      "cash": 9819.833195476103,
-      "equity": 9819.833195476103,
-      "return_pct": -1.8016680452389688,
+      "cash": 6550.409723189365,
+      "equity": 9828.793967481988,
+      "return_pct": -1.7120603251801203,
       "max_drawdown_pct": -2.9331991717270967,
-      "trades": 49,
-      "open_positions": 0,
-      "positions": []
+      "trades": 59,
+      "open_positions": 1,
+      "positions": [
+        {
+          "agent_id": "breakout",
+          "symbol": "CVX",
+          "qty": 15.375594341635813,
+          "avg_entry": 213.0664867172241,
+          "stop_loss": 211.10844526638584,
+          "opened_at": "2026-12-28 19:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "momentum",
       "name": "Agent C \u2014 Momentum",
       "strategy": "momentum",
       "description": "Rule benchmark: momentum + ADX + trend filter alignment.",
-      "cash": 9773.998567809405,
-      "equity": 9773.998567809405,
-      "return_pct": -2.2600143219059454,
+      "cash": 740.269438859726,
+      "equity": 9798.31641689896,
+      "return_pct": -2.0168358310103995,
       "max_drawdown_pct": -2.262458743579332,
-      "trades": 61,
-      "open_positions": 0,
-      "positions": []
+      "trades": 51,
+      "open_positions": 3,
+      "positions": [
+        {
+          "agent_id": "momentum",
+          "symbol": "CVX",
+          "qty": 15.33697354604044,
+          "avg_entry": 213.0664867172241,
+          "stop_loss": 211.10844526638584,
+          "opened_at": "2026-12-28 19:30:00+00:00"
+        },
+        {
+          "agent_id": "momentum",
+          "symbol": "XOM",
+          "qty": 20.231385206446202,
+          "avg_entry": 161.48069389343263,
+          "stop_loss": 159.9970709504032,
+          "opened_at": "2026-12-28 20:30:00+00:00"
+        },
+        {
+          "agent_id": "momentum",
+          "symbol": "UNH",
+          "qty": 7.100180194944747,
+          "avg_entry": 355.45763877868654,
+          "stop_loss": 350.8586785511329,
+          "opened_at": "2026-12-28 20:30:00+00:00"
+        }
+      ]
     },
     {
       "id": "ema_trend",
@@ -18309,8 +18343,8 @@
       "strategy": "ema_trend",
       "description": "Rule benchmark: EMA 20/50/200 trend confirmation with protective stops.",
       "cash": 4172.289655776882,
-      "equity": 9577.516072555249,
-      "return_pct": -4.224839274447511,
+      "equity": 9599.151018234406,
+      "return_pct": -4.008489817655936,
       "max_drawdown_pct": -4.396384959783872,
       "trades": 6,
       "open_positions": 2,
@@ -18339,8 +18373,8 @@
       "strategy": "supertrend",
       "description": "Rule benchmark: volatility-adjusted Supertrend direction follower.",
       "cash": 591.4744010185404,
-      "equity": 9478.53924118287,
-      "return_pct": -5.214607588171294,
+      "equity": 9484.290322724906,
+      "return_pct": -5.157096772750935,
       "max_drawdown_pct": -7.9017932483685716,
       "trades": 4,
       "open_positions": 3,
@@ -19092,7 +19126,7 @@
       },
       {
         "ts": "2026-12-28 20:30:00+00:00",
-        "equity": 9577.516072555249
+        "equity": 9599.151018234406
       }
     ],
     "breakout": [
@@ -19814,7 +19848,7 @@
       },
       {
         "ts": "2026-12-28 20:30:00+00:00",
-        "equity": 9819.833195476103
+        "equity": 9828.793967481988
       }
     ],
     "momentum": [
@@ -20516,27 +20550,27 @@
       },
       {
         "ts": "2026-12-28 15:30:00+00:00",
-        "equity": 9800.118232459698
+        "equity": 9803.385210989529
       },
       {
         "ts": "2026-12-28 16:30:00+00:00",
-        "equity": 9796.76527703717
+        "equity": 9803.385210989529
       },
       {
         "ts": "2026-12-28 17:30:00+00:00",
-        "equity": 9801.22592816189
+        "equity": 9803.385210989529
       },
       {
         "ts": "2026-12-28 18:30:00+00:00",
-        "equity": 9797.168668130993
+        "equity": 9803.385210989529
       },
       {
         "ts": "2026-12-28 19:30:00+00:00",
-        "equity": 9783.397392757011
+        "equity": 9800.118232459696
       },
       {
         "ts": "2026-12-28 20:30:00+00:00",
-        "equity": 9773.998567809405
+        "equity": 9798.31641689896
       }
     ],
     "supertrend": [
@@ -21258,58 +21292,43 @@
       },
       {
         "ts": "2026-12-28 20:30:00+00:00",
-        "equity": 9478.53924118287
+        "equity": 9484.290322724906
       }
     ]
   },
   "trades": [
     {
-      "id": 275,
-      "agent_id": "breakout",
-      "symbol": "CVX",
-      "side": "SELL",
-      "qty": 15.375594341635813,
-      "price": 212.74358110046387,
-      "fee": 1.635529500893816,
-      "slippage": 0.10642500305175781,
-      "stop_loss": 211.10844526638584,
-      "reason": "Inside range \u2014 no breakout",
-      "timeframe": "1h",
-      "ts": "2026-12-28 20:30:00+00:00",
-      "idempotency_key": "breakout:CVX:SELL:2026-12-28 20:30:00+00:00:1h"
-    },
-    {
-      "id": 276,
+      "id": 264,
       "agent_id": "momentum",
-      "symbol": "CVX",
-      "side": "SELL",
-      "qty": 15.315910245522852,
-      "price": 212.74358110046387,
-      "fee": 1.6291807967229084,
-      "slippage": 0.10642500305175781,
-      "stop_loss": 211.10844526638584,
-      "reason": "Momentum filters not aligned (mom=2.08%)",
+      "symbol": "XOM",
+      "side": "BUY",
+      "qty": 20.231385206446202,
+      "price": 161.48069389343263,
+      "fee": 1.6334890607811303,
+      "slippage": 0.08069999694824219,
+      "stop_loss": 159.9970709504032,
+      "reason": "Momentum 1.37% with ADX 44.2 and volume confirmation",
       "timeframe": "1h",
       "ts": "2026-12-28 20:30:00+00:00",
-      "idempotency_key": "momentum:CVX:SELL:2026-12-28 20:30:00+00:00:1h"
+      "idempotency_key": "momentum:XOM:BUY:2026-12-28 20:30:00+00:00:1h"
     },
     {
-      "id": 277,
+      "id": 265,
       "agent_id": "momentum",
       "symbol": "UNH",
-      "side": "SELL",
-      "qty": 9.202113851520895,
-      "price": 354.05289598083493,
-      "fee": 1.629017529138164,
-      "slippage": 0.17711500549316406,
-      "stop_loss": 349.82318233240994,
-      "reason": "Momentum filters not aligned (mom=2.34%)",
+      "side": "BUY",
+      "qty": 7.100180194944747,
+      "price": 355.45763877868654,
+      "fee": 1.261906643499127,
+      "slippage": 0.17763999938964845,
+      "stop_loss": 350.8586785511329,
+      "reason": "Momentum 2.64% with ADX 24.5 and volume confirmation",
       "timeframe": "1h",
       "ts": "2026-12-28 20:30:00+00:00",
-      "idempotency_key": "momentum:UNH:SELL:2026-12-28 20:30:00+00:00:1h"
+      "idempotency_key": "momentum:UNH:BUY:2026-12-28 20:30:00+00:00:1h"
     },
     {
-      "id": 269,
+      "id": 261,
       "agent_id": "ema_trend",
       "symbol": "AMD",
       "side": "BUY",
@@ -21324,7 +21343,7 @@
       "idempotency_key": "ema_trend:AMD:BUY:2026-12-28 19:30:00+00:00:1h"
     },
     {
-      "id": 270,
+      "id": 262,
       "agent_id": "breakout",
       "symbol": "CVX",
       "side": "BUY",
@@ -21339,43 +21358,13 @@
       "idempotency_key": "breakout:CVX:BUY:2026-12-28 19:30:00+00:00:1h"
     },
     {
-      "id": 271,
-      "agent_id": "momentum",
-      "symbol": "QQQ",
-      "side": "SELL",
-      "qty": 4.442557128203653,
-      "price": 677.6459928588868,
-      "fee": 1.5052405179869446,
-      "slippage": 0.33899249267578124,
-      "stop_loss": 668.7126914391011,
-      "reason": "Momentum filters not aligned (mom=0.36%)",
-      "timeframe": "1h",
-      "ts": "2026-12-28 19:30:00+00:00",
-      "idempotency_key": "momentum:QQQ:SELL:2026-12-28 19:30:00+00:00:1h"
-    },
-    {
-      "id": 272,
-      "agent_id": "momentum",
-      "symbol": "SPY",
-      "side": "SELL",
-      "qty": 4.59248309380928,
-      "price": 738.1907175598144,
-      "fee": 1.6950641952001946,
-      "slippage": 0.3692799987792969,
-      "stop_loss": 734.0708850144104,
-      "reason": "Momentum filters not aligned (mom=0.75%)",
-      "timeframe": "1h",
-      "ts": "2026-12-28 19:30:00+00:00",
-      "idempotency_key": "momentum:SPY:SELL:2026-12-28 19:30:00+00:00:1h"
-    },
-    {
-      "id": 273,
+      "id": 263,
       "agent_id": "momentum",
       "symbol": "CVX",
       "side": "BUY",
-      "qty": 15.315910245522852,
+      "qty": 15.33697354604044,
       "price": 213.0664867172241,
-      "fee": 1.6316535934449459,
+      "fee": 1.6338975351649214,
       "slippage": 0.1064800033569336,
       "stop_loss": 211.10844526638584,
       "reason": "Momentum 2.38% with ADX 48.7 and volume confirmation",
@@ -21384,22 +21373,7 @@
       "idempotency_key": "momentum:CVX:BUY:2026-12-28 19:30:00+00:00:1h"
     },
     {
-      "id": 274,
-      "agent_id": "momentum",
-      "symbol": "UNH",
-      "side": "BUY",
-      "qty": 9.202113851520895,
-      "price": 354.5371653442383,
-      "fee": 1.6312456800465847,
-      "slippage": 0.17717999267578124,
-      "stop_loss": 349.82318233240994,
-      "reason": "Momentum 2.56% with ADX 23.6 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 19:30:00+00:00",
-      "idempotency_key": "momentum:UNH:BUY:2026-12-28 19:30:00+00:00:1h"
-    },
-    {
-      "id": 265,
+      "id": 259,
       "agent_id": "breakout",
       "symbol": "JNJ",
       "side": "SELL",
@@ -21414,7 +21388,7 @@
       "idempotency_key": "breakout:JNJ:SELL:2026-12-28 18:30:00+00:00:1h"
     },
     {
-      "id": 266,
+      "id": 260,
       "agent_id": "breakout",
       "symbol": "CVX",
       "side": "SELL",
@@ -21429,37 +21403,7 @@
       "idempotency_key": "breakout:CVX:SELL:2026-12-28 18:30:00+00:00:1h"
     },
     {
-      "id": 267,
-      "agent_id": "momentum",
-      "symbol": "MSFT",
-      "side": "SELL",
-      "qty": 7.299570533984475,
-      "price": 464.75761724853515,
-      "fee": 1.6962655041561212,
-      "slippage": 0.23249505615234375,
-      "stop_loss": 460.03000783908067,
-      "reason": "Momentum filters not aligned (mom=1.31%)",
-      "timeframe": "1h",
-      "ts": "2026-12-28 18:30:00+00:00",
-      "idempotency_key": "momentum:MSFT:SELL:2026-12-28 18:30:00+00:00:1h"
-    },
-    {
-      "id": 268,
-      "agent_id": "momentum",
-      "symbol": "SPY",
-      "side": "BUY",
-      "qty": 4.59248309380928,
-      "price": 739.0793769836425,
-      "fee": 1.697104771890237,
-      "slippage": 0.3693550109863281,
-      "stop_loss": 734.0708850144104,
-      "reason": "Momentum 0.82% with ADX 41.7 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 18:30:00+00:00",
-      "idempotency_key": "momentum:SPY:BUY:2026-12-28 18:30:00+00:00:1h"
-    },
-    {
-      "id": 261,
+      "id": 258,
       "agent_id": "breakout",
       "symbol": "UNH",
       "side": "SELL",
@@ -21474,52 +21418,7 @@
       "idempotency_key": "breakout:UNH:SELL:2026-12-28 17:30:00+00:00:1h"
     },
     {
-      "id": 262,
-      "agent_id": "momentum",
-      "symbol": "NVDA",
-      "side": "SELL",
-      "qty": 23.32722925095873,
-      "price": 140.31980438995362,
-      "fee": 1.6366361227270665,
-      "slippage": 0.07019499969482422,
-      "stop_loss": 136.02139202323966,
-      "reason": "Momentum filters not aligned (mom=1.28%)",
-      "timeframe": "1h",
-      "ts": "2026-12-28 17:30:00+00:00",
-      "idempotency_key": "momentum:NVDA:SELL:2026-12-28 17:30:00+00:00:1h"
-    },
-    {
-      "id": 263,
-      "agent_id": "momentum",
-      "symbol": "CVX",
-      "side": "SELL",
-      "qty": 15.38153258329365,
-      "price": 212.47371183013917,
-      "fee": 1.6340856608043155,
-      "slippage": 0.10629000091552734,
-      "stop_loss": 210.22688123488743,
-      "reason": "Momentum filters not aligned (mom=1.94%)",
-      "timeframe": "1h",
-      "ts": "2026-12-28 17:30:00+00:00",
-      "idempotency_key": "momentum:CVX:SELL:2026-12-28 17:30:00+00:00:1h"
-    },
-    {
-      "id": 264,
-      "agent_id": "momentum",
-      "symbol": "MSFT",
-      "side": "BUY",
-      "qty": 7.299570533984475,
-      "price": 465.68273721313477,
-      "fee": 1.6996419933731173,
-      "slippage": 0.23272500610351562,
-      "stop_loss": 460.03000783908067,
-      "reason": "Momentum 1.49% with ADX 42.0 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 17:30:00+00:00",
-      "idempotency_key": "momentum:MSFT:BUY:2026-12-28 17:30:00+00:00:1h"
-    },
-    {
-      "id": 257,
+      "id": 256,
       "agent_id": "breakout",
       "symbol": "CVX",
       "side": "BUY",
@@ -21534,7 +21433,7 @@
       "idempotency_key": "breakout:CVX:BUY:2026-12-28 16:30:00+00:00:1h"
     },
     {
-      "id": 258,
+      "id": 257,
       "agent_id": "breakout",
       "symbol": "UNH",
       "side": "BUY",
@@ -21547,36 +21446,6 @@
       "timeframe": "1h",
       "ts": "2026-12-28 16:30:00+00:00",
       "idempotency_key": "breakout:UNH:BUY:2026-12-28 16:30:00+00:00:1h"
-    },
-    {
-      "id": 259,
-      "agent_id": "momentum",
-      "symbol": "CVX",
-      "side": "BUY",
-      "qty": 15.38153258329365,
-      "price": 212.39613828277587,
-      "fee": 1.6334890607811303,
-      "slippage": 0.10614499664306641,
-      "stop_loss": 210.22688123488743,
-      "reason": "Momentum 1.50% with ADX 46.6 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 16:30:00+00:00",
-      "idempotency_key": "momentum:CVX:BUY:2026-12-28 16:30:00+00:00:1h"
-    },
-    {
-      "id": 260,
-      "agent_id": "momentum",
-      "symbol": "QQQ",
-      "side": "BUY",
-      "qty": 4.442557128203653,
-      "price": 676.0628380737305,
-      "fee": 1.5017238901990217,
-      "slippage": 0.33786248779296874,
-      "stop_loss": 668.7126914391011,
-      "reason": "Momentum 0.44% with ADX 34.8 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 16:30:00+00:00",
-      "idempotency_key": "momentum:QQQ:BUY:2026-12-28 16:30:00+00:00:1h"
     },
     {
       "id": 250,
@@ -21667,21 +21536,6 @@
       "timeframe": "1h",
       "ts": "2026-12-28 15:30:00+00:00",
       "idempotency_key": "momentum:CVX:SELL:2026-12-28 15:30:00+00:00:1h"
-    },
-    {
-      "id": 256,
-      "agent_id": "momentum",
-      "symbol": "NVDA",
-      "side": "BUY",
-      "qty": 23.32722925095873,
-      "price": 140.08500688934325,
-      "fee": 1.6338975351649214,
-      "slippage": 0.07000749969482423,
-      "stop_loss": 136.02139202323966,
-      "reason": "Momentum 3.08% with ADX 27.4 and volume confirmation",
-      "timeframe": "1h",
-      "ts": "2026-12-28 15:30:00+00:00",
-      "idempotency_key": "momentum:NVDA:BUY:2026-12-28 15:30:00+00:00:1h"
     },
     {
       "id": 244,
@@ -23062,6 +22916,186 @@
       "timeframe": "1h",
       "ts": "2026-12-17 20:30:00+00:00",
       "idempotency_key": "momentum:AMD:BUY:2026-12-17 20:30:00+00:00:1h"
+    },
+    {
+      "id": 158,
+      "agent_id": "momentum",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 5.578265945240474,
+      "price": 667.8877931213378,
+      "fee": 1.862827865805287,
+      "slippage": 0.3337770080566406,
+      "stop_loss": 657.1721866686656,
+      "reason": "Momentum 5.36% with ADX 29.4 and volume confirmation",
+      "timeframe": "1h",
+      "ts": "2026-12-17 20:30:00+00:00",
+      "idempotency_key": "momentum:QQQ:BUY:2026-12-17 20:30:00+00:00:1h"
+    },
+    {
+      "id": 154,
+      "agent_id": "breakout",
+      "symbol": "AMD",
+      "side": "BUY",
+      "qty": 4.733851339840722,
+      "price": 504.45211221313474,
+      "fee": 1.1940006536428152,
+      "slippage": 0.25210000610351563,
+      "stop_loss": 483.76171481761935,
+      "reason": "Close 504.20 broke 20-bar high 501.74",
+      "timeframe": "1h",
+      "ts": "2026-12-17 19:30:00+00:00",
+      "idempotency_key": "breakout:AMD:BUY:2026-12-17 19:30:00+00:00:1h"
+    },
+    {
+      "id": 155,
+      "agent_id": "breakout",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 5.150214169970269,
+      "price": 718.9342997131348,
+      "fee": 1.8513328088301195,
+      "slippage": 0.3592875061035156,
+      "stop_loss": 710.3609478547845,
+      "reason": "Close 718.58 broke 20-bar high 717.85",
+      "timeframe": "1h",
+      "ts": "2026-12-17 19:30:00+00:00",
+      "idempotency_key": "breakout:SPY:BUY:2026-12-17 19:30:00+00:00:1h"
+    },
+    {
+      "id": 156,
+      "agent_id": "breakout",
+      "symbol": "QQQ",
+      "side": "BUY",
+      "qty": 3.3790836577829344,
+      "price": 666.7832372131347,
+      "fee": 1.1265581700752527,
+      "slippage": 0.33322500610351563,
+      "stop_loss": 655.8311133249692,
+      "reason": "Close 666.45 broke 20-bar high 665.60",
+      "timeframe": "1h",
+      "ts": "2026-12-17 19:30:00+00:00",
+      "idempotency_key": "breakout:QQQ:BUY:2026-12-17 19:30:00+00:00:1h"
+    },
+    {
+      "id": 151,
+      "agent_id": "breakout",
+      "symbol": "JPM",
+      "side": "SELL",
+      "qty": 10.879679392116174,
+      "price": 300.2398196411133,
+      "fee": 1.6332564892210486,
+      "slippage": 0.15019500732421875,
+      "stop_loss": 295.6542610890188,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 18:30:00+00:00",
+      "idempotency_key": "breakout:JPM:SELL:2026-12-17 18:30:00+00:00:1h"
+    },
+    {
+      "id": 152,
+      "agent_id": "breakout",
+      "symbol": "SPY",
+      "side": "SELL",
+      "qty": 4.564880992370375,
+      "price": 715.8718654785156,
+      "fee": 1.633934935847799,
+      "slippage": 0.358114990234375,
+      "stop_loss": 706.3364165836729,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 18:30:00+00:00",
+      "idempotency_key": "breakout:SPY:SELL:2026-12-17 18:30:00+00:00:1h"
+    },
+    {
+      "id": 153,
+      "agent_id": "breakout",
+      "symbol": "QQQ",
+      "side": "SELL",
+      "qty": 2.671694624148563,
+      "price": 663.16825,
+      "fee": 0.8858915242155051,
+      "slippage": 0.33175,
+      "stop_loss": 651.177816473967,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 18:30:00+00:00",
+      "idempotency_key": "breakout:QQQ:SELL:2026-12-17 18:30:00+00:00:1h"
+    },
+    {
+      "id": 144,
+      "agent_id": "breakout",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "qty": 17.84099553303866,
+      "price": 135.61215267944337,
+      "fee": 1.209727905089853,
+      "slippage": 0.06783999633789063,
+      "stop_loss": 127.50424170856706,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 16:30:00+00:00",
+      "idempotency_key": "breakout:NVDA:SELL:2026-12-17 16:30:00+00:00:1h"
+    },
+    {
+      "id": 145,
+      "agent_id": "breakout",
+      "symbol": "AMD",
+      "side": "SELL",
+      "qty": 3.013390513288956,
+      "price": 494.3127175598145,
+      "fee": 0.744778626846414,
+      "slippage": 0.24727999877929688,
+      "stop_loss": 462.3388093317235,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 16:30:00+00:00",
+      "idempotency_key": "breakout:AMD:SELL:2026-12-17 16:30:00+00:00:1h"
+    },
+    {
+      "id": 146,
+      "agent_id": "breakout",
+      "symbol": "GS",
+      "side": "SELL",
+      "qty": 3.6601586760997686,
+      "price": 816.841375,
+      "fee": 1.4948845228517573,
+      "slippage": 0.408625,
+      "stop_loss": 796.8885665295554,
+      "reason": "Inside range \u2014 no breakout",
+      "timeframe": "1h",
+      "ts": "2026-12-17 16:30:00+00:00",
+      "idempotency_key": "breakout:GS:SELL:2026-12-17 16:30:00+00:00:1h"
+    },
+    {
+      "id": 147,
+      "agent_id": "breakout",
+      "symbol": "JPM",
+      "side": "BUY",
+      "qty": 10.879679392116174,
+      "price": 300.400125,
+      "fee": 1.6341285246758115,
+      "slippage": 0.150125,
+      "stop_loss": 295.6542610890188,
+      "reason": "Close 300.25 broke 20-bar high 299.87",
+      "timeframe": "1h",
+      "ts": "2026-12-17 16:30:00+00:00",
+      "idempotency_key": "breakout:JPM:BUY:2026-12-17 16:30:00+00:00:1h"
+    },
+    {
+      "id": 148,
+      "agent_id": "breakout",
+      "symbol": "SPY",
+      "side": "BUY",
+      "qty": 4.564880992370375,
+      "price": 715.7776929016113,
+      "fee": 1.6337199925446426,
+      "slippage": 0.35770999145507815,
+      "stop_loss": 706.3364165836729,
+      "reason": "Close 715.42 broke 20-bar high 714.72",
+      "timeframe": "1h",
+      "ts": "2026-12-17 16:30:00+00:00",
+      "idempotency_key": "breakout:SPY:BUY:2026-12-17 16:30:00+00:00:1h"
     }
   ],
   "research": {
