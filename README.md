@@ -207,6 +207,10 @@ npm run pe-train
 npm run pe-eval
 ```
 
+### Nightly Gemini research (opt-in)
+
+The bounded paper-only nightly workflow runs one allowlisted research experiment, doubles costs for stress testing, retrains XGBoost in purged historical folds, and retains aggregate successes and failures as Actions artifacts. It never writes to the forward paper books or promotes a strategy. Setup and limitations: [Nightly research runbook](docs/NIGHTLY_RESEARCH.md).
+
 ### Research LLM providers
 
 `TRENDLAB_LLM_PROVIDER=auto` (default) tries free-cloud keys in order, then Ollama, then rule-based fallback. Explicit: `google`, `groq`, `openrouter`, `cloudflare`, `cerebras`, `mistral`, `ollama`, `fallback`.
@@ -255,3 +259,13 @@ Apply migrations `001`–`004` under `supabase/migrations/`. Set `SUPABASE_URL` 
 - Experiment accept ≠ promote; paper agent params stay on defaults unless you change code/config yourself.
 - Delayed/IEX vs consolidated feeds are labeled in candle metadata; do not treat IEX as SIP.
 - Not a broker, not investment advice, not a claim of edge. Metrics are research diagnostics under the assumptions above.
+
+### Paper research risk controls
+
+The [risk and execution upgrade](docs/RISK_UPGRADES.md) covers deterministic next-open and gap-stop fills, portfolio concentration, benchmark analytics, deflated Sharpe diagnostics and leakage-safe temporal validation. These are historical/research simulations only, not brokerage execution.
+
+For offline model experiments, [Colab risk-aware training](docs/COLAB_RISK_TRAINING.md) shares the same deterministic reference engine, adds purged panel validation and generates verified synthetic risk-instruction examples. The Qwen adapter pilot is opt-in and paper-only; the test set stays sealed.
+
+### Read-only historical news research
+
+See [news research](docs/NEWS_RESEARCH.md) and the portable [Alpaca/SEC Colab notebook](notebooks/TrendLabs_Alpaca_News_Research.ipynb). The new nightly research path requires explicitly opted-in Alpaca market data and Gemini credentials; there is no silent Yahoo fallback in that path. It does not execute or promote strategies.

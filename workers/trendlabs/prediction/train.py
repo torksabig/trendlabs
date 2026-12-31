@@ -17,7 +17,7 @@ from trendlabs.prediction.baselines import run_baselines_walk_forward
 from trendlabs.prediction.dataset import PE_DIR, load_exported_dataset
 from trendlabs.prediction.features import FEATURE_COLUMNS
 from trendlabs.prediction.metrics_ic import evaluate_scores, fold_mean_ic_stats
-from trendlabs.prediction.walk_forward import generate_purged_folds, mask_dates, unique_sorted_dates
+from trendlabs.prediction.walk_forward import generate_purged_folds, mask_dates, unique_sorted_dates, training_rows
 
 # Simple regularized defaults — no hyperparameter hunt.
 XGB_PARAMS: dict[str, Any] = {
@@ -94,7 +94,7 @@ def run_xgb_walk_forward(
 
     oos_parts: list[pd.DataFrame] = []
     for fold in folds:
-        train = mask_dates(rank_panel, fold.train_dates)
+        train = training_rows(rank_panel, fold)
         test = mask_dates(rank_panel, fold.test_dates)
         if test.empty or train.empty:
             continue

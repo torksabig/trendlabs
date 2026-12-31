@@ -1,0 +1,73 @@
+name: TrendLabs nightly paper research
+on:
+  schedule:
+    - cron: "15 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: trendlabs-nightly-paper
+  cancel-in-progress: false
+jobs:
+  research:
+    # Explicit opt-in; use an unbilled Gemini project and confirm free quota first.
+    if: vars.TRENDLAB_NIGHTLY_RESEARCH == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install research dependencies
+        run: python -m pip install -r workers/requirements.txt
+      - name: Restore prior aggregate research memory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/nightly"
+          # Earlier disabled/skipped runs may be marked success but have no artifact.
+          previous=""
+          runs=$(gh run list --workflow nightly-research.yml --branch main --status success --limit 30 --json databaseId --jq '.[].databaseId')
+          for run_id in $runs; do
+            names=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts" --jq '.artifacts[] | select(.expired == false) | .name')
+            if grep -qx trendlabs-nightly-research <<< "$names"; then
+              previous="$run_id"
+              break
+            fi
+          done
+          if [ -n "$previous" ]; then
+            gh run download "$previous" --name trendlabs-nightly-research --dir "$RUNNER_TEMP/nightly"
+            test -s "$RUNNER_TEMP/nightly/history.json"
+          else
+            echo "No retained research artifact found; starting a new history."
+          fi
+      - name: Run tests
+        working-directory: workers
+        run: python -m unittest trendlabs.test_nightly_research trendlabs.test_llm_providers
+      - name: One Gemini proposal and paper-only OOS tests
+        working-directory: workers
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ALPACA_API_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_API_SECRET: ${{ secrets.ALPACA_API_SECRET }}
+          GOOGLE_AI_API_KEY: ""
+          GEMINI_MODEL: ${{ vars.TRENDLAB_GEMINI_MODEL }}
+        run: |
+          test -n "$GEMINI_API_KEY" || { echo "GEMINI_API_KEY is missing"; exit 1; }
+          test -n "$ALPACA_API_KEY" && test -n "$ALPACA_API_SECRET" || { echo "Alpaca market-data credentials missing"; exit 1; }
+          python -m trendlabs.nightly_research --out "$RUNNER_TEMP/nightly" --model "${GEMINI_MODEL:-gemini-3.5-flash-lite}"
+          cat "$RUNNER_TEMP/nightly/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save aggregate memory and report
+        uses: actions/upload-artifact@v4
+        with:
+          name: trendlabs-nightly-research
+          path: |
+            ${{ runner.temp }}/nightly/history.json
+            ${{ runner.temp }}/nightly/report.json
+            ${{ runner.temp }}/nightly/report.md
+          retention-days: 30
+          if-no-files-found: error

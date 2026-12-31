@@ -23,7 +23,8 @@
     "pe-train": "cd workers && ../.venv/bin/python -m trendlabs.prediction.train --with-baselines",
     "challengers": ".venv/bin/python workers/trendlabs/challengers.py",
     "pe-eval": "cd workers && ../.venv/bin/python -m trendlabs.prediction.eval",
-    "seed": "cd workers && ../.venv/bin/python -m trendlabs.seed --no-ollama"
+    "seed": "cd workers && ../.venv/bin/python -m trendlabs.seed --no-ollama",
+    "news": "cd workers && ../.venv/bin/python -m trendlabs.news"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.4.0",

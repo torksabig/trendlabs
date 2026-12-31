@@ -15,6 +15,11 @@ class RiskConfig:
     max_positions: int = 3
     atr_stop_mult: float = 2.0
     min_notional: float = 25.0
+    max_gross_exposure: float = 1.0
+    max_sector_exposure: float = 0.40
+    max_pairwise_corr: float = 0.75
+    min_correlation_pairs: int = 20
+    correlation_window: int = 60
 
 
 @dataclass(frozen=True)

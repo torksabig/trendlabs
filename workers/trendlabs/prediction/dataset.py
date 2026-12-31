@@ -96,6 +96,7 @@ def build_research_dataset(
         "volume",
         "R",
         "z",
+        "label_end_ts",
         "sigma_20",
         *FEATURE_COLUMNS,
     ]
